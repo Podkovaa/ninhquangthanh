@@ -1,15 +1,25 @@
 """Build Warm Editorial (portfolio/warm-editorial) — standalone Index.html.
 
-Same pipeline as portfolio/v2/build.py: images inlined as data-URIs from
-%TEMP%/v2assets (shared with v2); favicon set is the warm-bronze variant
-from picture/logo-mark-warm.svg + %TEMP%/warm-editorial-assets PNGs.
-Light-only edition — one theme-color meta.
+Same pipeline as portfolio/v2/build.py: images inlined as data-URIs. Assets are
+read first from the in-repo `assets/` folder (committed, reproducible clones);
+if a file is absent there, the legacy %TEMP% caches (v2assets /
+warm-editorial-assets) and picture/ are used as fallbacks. Light-only edition
+— one theme-color meta.
 """
 import base64, os, tempfile
 
 here = os.path.dirname(os.path.abspath(__file__))
-assets = os.path.join(tempfile.gettempdir(), "v2assets")
-warm = os.path.join(tempfile.gettempdir(), "warm-editorial-assets")
+repo_assets = os.path.join(here, "assets")
+fallback_webp = os.path.join(tempfile.gettempdir(), "v2assets")
+fallback_warm = os.path.join(tempfile.gettempdir(), "warm-editorial-assets")
+
+def asset(name, *fallback_dirs):
+    """First existing location for an asset: in-repo assets/, then fallbacks."""
+    candidates = [os.path.join(repo_assets, name)] + [os.path.join(d, name) for d in fallback_dirs if d]
+    for p in candidates:
+        if os.path.exists(p):
+            return p
+    raise SystemExit("missing asset: " + name + " (searched: " + ", ".join(candidates) + ")")
 
 with open(os.path.join(here, "src.html"), encoding="utf-8") as f:
     src = f.read()
@@ -22,24 +32,26 @@ def b64(path):
     with open(path, "rb") as f:
         return base64.b64encode(f.read()).decode("ascii")
 
+IMG = lambda n: data_uri(asset(n, fallback_webp))
+
 repl = {
-    "{{IMG_COVER}}": data_uri(os.path.join(assets, "cover.webp")),
-    "{{IMG_CITATION}}": data_uri(os.path.join(assets, "citation.webp")),
-    "{{IMG_POSTER}}": data_uri(os.path.join(assets, "poster.webp")),
-    "{{IMG_HACKATHON}}": data_uri(os.path.join(assets, "hackathon.webp")),
-    "{{IMG_IBM_BPM}}": data_uri(os.path.join(assets, "case-ibm-bpm.webp")),
-    "{{IMG_FUND_1}}": data_uri(os.path.join(assets, "case-fund-1.webp")),
-    "{{IMG_FUND_2}}": data_uri(os.path.join(assets, "case-fund-2.webp")),
-    "{{IMG_FUND_3}}": data_uri(os.path.join(assets, "case-fund-3.webp")),
-    "{{IMG_LARKLINK}}": data_uri(os.path.join(assets, "case-larklink.webp")),
-    "{{IMG_NFTIFY_1}}": data_uri(os.path.join(assets, "case-nftify-1.webp")),
-    "{{IMG_NFTIFY_2}}": data_uri(os.path.join(assets, "case-nftify-2.webp")),
-    "{{IMG_MINIPOS}}": data_uri(os.path.join(assets, "case-minipos.webp")),
-    "{{IMG_FUTURE_1}}": data_uri(os.path.join(assets, "case-future-1.webp")),
-    "{{IMG_FUTURE_2}}": data_uri(os.path.join(assets, "case-future-2.webp")),
-    "{{LOGO_TCBS}}": data_uri(os.path.join(assets, "logo-tcbs.webp")),
-    "{{LOGO_EKOIOS}}": data_uri(os.path.join(assets, "logo-ekoios.webp")),
-    "{{LOGO_VTI}}": data_uri(os.path.join(assets, "logo-vti.webp")),
+    "{{IMG_COVER}}": IMG("cover.webp"),
+    "{{IMG_CITATION}}": IMG("citation.webp"),
+    "{{IMG_POSTER}}": IMG("poster.webp"),
+    "{{IMG_HACKATHON}}": IMG("hackathon.webp"),
+    "{{IMG_IBM_BPM}}": IMG("case-ibm-bpm.webp"),
+    "{{IMG_FUND_1}}": IMG("case-fund-1.webp"),
+    "{{IMG_FUND_2}}": IMG("case-fund-2.webp"),
+    "{{IMG_FUND_3}}": IMG("case-fund-3.webp"),
+    "{{IMG_LARKLINK}}": IMG("case-larklink.webp"),
+    "{{IMG_NFTIFY_1}}": IMG("case-nftify-1.webp"),
+    "{{IMG_NFTIFY_2}}": IMG("case-nftify-2.webp"),
+    "{{IMG_MINIPOS}}": IMG("case-minipos.webp"),
+    "{{IMG_FUTURE_1}}": IMG("case-future-1.webp"),
+    "{{IMG_FUTURE_2}}": IMG("case-future-2.webp"),
+    "{{LOGO_TCBS}}": IMG("logo-tcbs.webp"),
+    "{{LOGO_EKOIOS}}": IMG("logo-ekoios.webp"),
+    "{{LOGO_VTI}}": IMG("logo-vti.webp"),
 }
 for k, v in repl.items():
     assert k in src, k
@@ -49,16 +61,16 @@ assert "{{IMG_" not in src
 
 icons = (
     '<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,'
-    + b64(r"c:\Workspace\personal\picture\logo-mark-warm.svg") + '">\n'
+    + b64(asset("logo-mark-warm.svg", r"c:\Workspace\personal\picture")) + '">\n'
     '<link rel="alternate icon" type="image/png" sizes="32x32" href="data:image/png;base64,'
-    + b64(os.path.join(warm, "favicon-32.png")) + '">\n'
+    + b64(asset("favicon-32.png", fallback_warm)) + '">\n'
     '<link rel="apple-touch-icon" href="data:image/png;base64,'
-    + b64(os.path.join(warm, "apple-touch-icon.png")) + '">\n'
+    + b64(asset("apple-touch-icon.png", fallback_warm)) + '">\n'
 )
 
 # Embedded fonts (Lora + Inter, latin/vietnamese/latin-ext woff2 subsets) — the
 # standalone file renders offline, no Google Fonts request at runtime.
-fonts_path = r"c:\Workspace\personal\picture\fonts-inline.css"
+fonts_path = asset("fonts-inline.css", r"c:\Workspace\personal\picture")
 fonts_inline = ""
 if os.path.exists(fonts_path):
     fonts_inline = '<style>\n' + open(fonts_path, encoding="utf-8").read() + '\n</style>\n'
@@ -70,7 +82,7 @@ font_links = (
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap">'
 )
 assert font_links in src, "google fonts link block missing"
-assert "data:font/woff2" in fonts_inline, "fonts-inline.css missing or stale — refresh picture/fonts-inline.css"
+assert "data:font/woff2" in fonts_inline, "fonts-inline.css missing or stale — refresh assets/fonts-inline.css"
 src = src.replace(font_links, "")
 assert "fonts.googleapis" not in src
 

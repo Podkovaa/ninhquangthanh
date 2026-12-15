@@ -11,6 +11,7 @@ A personal portfolio site for **Ninh Quang Thanh** — Business Analyst & Produc
 | Path | Purpose |
 | --- | --- |
 | `portfolio/warm-editorial/` | Source of truth for the deployed "Warm Editorial" edition (`src.html` + build script) |
+| `portfolio/warm-editorial/assets/` | Compressed build assets (webp images, favicon PNGs, inlined fonts CSS, logo SVG) — committed so any clone builds without preprocessing |
 | `portfolio/v2/` | v2 design line (source of truth for the UI/content rules the live edition complies with) |
 | `gas/` | Google Apps Script deployment package: `Code.gs` server, `appsscript.json` manifest, build + deploy scripts |
 | `infrastructure/` | Deployment state bookkeeping (`gas-deployment.json`), go-live checklist, one-shot smoke test |
@@ -20,7 +21,7 @@ A personal portfolio site for **Ninh Quang Thanh** — Business Analyst & Produc
 
 ```
 portfolio/warm-editorial/src.html          (page source: layout, content, router)
-        │  python build.py                 (images → webp, inlined as data URIs)
+        │  python build.py                 (assets/ → inlined as data URIs)
         ▼
 portfolio/warm-editorial/Index.html        (generated, local preview)
         │  python gas/build.py             (copy → gas/index.html, sanity asserts)
@@ -31,7 +32,7 @@ gas/index.html                             (deployment artifact, ~2.7 MB all-in-
 Apps Script web app  ── doGet() ──►  fixes data-initial-route from ?page=/?case= and serves
 ```
 
-Everything the browser needs (fonts, images, favicon) is inlined in `gas/index.html`; the server's only job is resolving the initial view from URL parameters.
+Everything the browser needs (images, fonts, favicon) is committed in `portfolio/warm-editorial/assets/` and inlined in `gas/index.html`; the server's only job is resolving the initial view from URL parameters. No preprocessing step is needed on a fresh clone — `python build.py` runs as-is.
 
 ## URL routes
 
