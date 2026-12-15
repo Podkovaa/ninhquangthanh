@@ -49,6 +49,14 @@ repl = {
     "{{IMG_MINIPOS}}": IMG("case-minipos.webp"),
     "{{IMG_FUTURE_1}}": IMG("case-future-1.webp"),
     "{{IMG_FUTURE_2}}": IMG("case-future-2.webp"),
+    # thumbnails (assets/thumb-*.webp, 480px q80) for the case-index cards,
+    # which render at max 7rem; full-size copies stay in the case pages only
+    "{{THUMB_IBM_BPM}}": IMG("thumb-ibm-bpm.webp"),
+    "{{THUMB_FUND_2}}": IMG("thumb-fund-2.webp"),
+    "{{THUMB_LARKLINK}}": IMG("thumb-larklink.webp"),
+    "{{THUMB_MINIPOS}}": IMG("thumb-minipos.webp"),
+    "{{THUMB_NFTIFY_2}}": IMG("thumb-nftify-2.webp"),
+    "{{THUMB_FUTURE_1}}": IMG("thumb-future-1.webp"),
     "{{LOGO_TCBS}}": IMG("logo-tcbs.webp"),
     "{{LOGO_EKOIOS}}": IMG("logo-ekoios.webp"),
     "{{LOGO_VTI}}": IMG("logo-vti.webp"),
@@ -56,7 +64,7 @@ repl = {
 for k, v in repl.items():
     assert k in src, k
     src = src.replace(k, v)
-assert "{{IMG_" not in src
+assert "{{IMG_" not in src and "{{THUMB_" not in src
 
 
 icons = (
