@@ -27,22 +27,35 @@ jobs:
       - name: Build Warm Editorial from committed assets
         run: python portfolio/warm-editorial/build.py
 
-      - name: Refresh gas artifact
-        run: python gas/build.py
-
       - name: Detect drift between committed artifact and fresh build
         run: |
           # gas/index.html is committed as the deployment artifact. A fresh
           # build from sources must reproduce it exactly; a mismatch means
           # source changes were pushed without regenerating/committing the
-          # artifact (or gas/Code.gs diverged). Rebuild the page and compare.
-          cp gas/index.html /tmp/committed-artifact.html
+          # artifact (or gas/Code.gs diverged). Snapshot the COMMITTED copy
+          # first (git show, not the working tree — building overwrites
+          # gas/index.html in place), rebuild, then compare.
+          git show HEAD:gas/index.html > /tmp/committed-artifact.html
           python gas/build.py
           if ! cmp -s /tmp/committed-artifact.html gas/index.html; then
             echo "::error::gas/index.html is stale — sources changed. Run 'python gas/build.py' locally, commit the artifact, then (only on go-live) deploy."
             diff <(head -c 2000 /tmp/committed-artifact.html) <(head -c 2000 gas/index.html) | head -40 || true
             exit 1
           fi
+
+      - name: JS syntax check on inline scripts
+        run: |
+          node -e "
+          const fs = require('fs');
+          const src = fs.readFileSync('gas/index.html', 'utf8');
+          const scripts = [...src.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+          console.log('inline script blocks found:', scripts.length);
+          if (!scripts.length) { console.error('::error::no inline scripts found — build broken?'); process.exit(1); }
+          for (let i = 0; i < scripts.length; i++) {
+            try { new Function(scripts[i]); console.log('script', i, `(${scripts[i].length} chars): parse OK`); }
+            catch (e) { console.error('::error::inline script ' + i + ' has a syntax error: ' + e.message); process.exit(1); }
+          }
+          "
 
       - name: Sanity-check served artifact
         run: |

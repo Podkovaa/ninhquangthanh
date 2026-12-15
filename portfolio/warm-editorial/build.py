@@ -91,13 +91,18 @@ assert "fonts.googleapis" not in src
 # wrapper has its own Google icon. If the browser allows same-origin access to
 # the parent, we copy our icon link up there; otherwise this is a silent no-op.
 favicon_propagate = (
-    "<script>(function(){try{var w=(window.parent&&window.parent!==window)?window.parent:window;"
-    "var f=function(){try{var src=document.querySelector(\"link[rel='icon']\");if(!src)return;"
+    "<script>(function(){try{"
+    "var w=(window.parent&&window.parent!==window)?window.parent:window;"
+    "var f=function(){try{"
+    "var src=document.querySelector(\"link[rel='icon']\");if(!src)return;"
     "var d=(w.document&&w.document.head)?w:null;if(!d)return;"
-    "var old=d.document.querySelectorAll('link[rel=\"icon\"]');for(var i=old.length-1;i>=0;i--)old[i].parentNode.removeChild(old[i]);"
-    "var l=d.document.createElement('link');l.rel='icon';l.type='image/svg+xml';l.href=src.href;d.document.head.appendChild(l);"
+    "var old=d.document.querySelectorAll('link[rel=\"icon\"]');"
+    "for(var i=old.length-1;i>=0;i--)old[i].parentNode.removeChild(old[i]);"
+    "var l=d.document.createElement('link');l.rel='icon';l.type='image/svg+xml';l.href=src.href;"
+    "d.document.head.appendChild(l);"
     "}catch(e){}};"
-    "if(w.document.readyState!=='loading'){f();}else{w.addEventListener('load',f);}}catch(e){})();</script>"
+    "if(w.document.readyState!=='loading'){f();}else{w.addEventListener('load',f);}"
+    "}catch(e){}})();</script>"
 )
 
 standalone = (
