@@ -1,0 +1,38 @@
+{
+  "project": "Ninh Quang Thanh — Business Analyst Portfolio (Warm Editorial)",
+  "provider": "Google Apps Script (web app)",
+  "scriptProject": {
+    "title": "Portfolio - Warm Editorial",
+    "scriptId": "1t-NmOHdPkac3teIjogzGgVhrZqeCUEThLDVzmGy2FjjAanj3_D8bFRxt",
+    "editorUrl": "https://script.google.com/d/1t-NmOHdPkac3teIjogzGgVhrZqeCUEThLDVzmGy2FjjAanj3_D8bFRxt/edit"
+  },
+  "publicDeployment": {
+    "deploymentId": "AKfycby09CBmRWOn-OIgTIdUFedUXsnP60k5RK0LgKvJQ-P6q36VoemSj7xv4se_iUKCptY",
+    "execUrl": "https://script.google.com/macros/s/AKfycby09CBmRWOn-OIgTIdUFedUXsnP60k5RK0LgKvJQ-P6q36VoemSj7xv4se_iUKCptY/exec",
+    "officialLinkConfirmed": "2026-12-15 — user chốt đây là link chính thức của dự án, gửi khách; URL bất biến mọi lần golive",
+    "access": "ANYONE_ANONYMOUS (UI: Anyone — public, kể cả khách vãng lai)",
+    "executeAs": "USER_DEPLOYING",
+    "note": "URL cố định vĩnh viễn; golive chỉ tăng version ẩn danh bên trong cùng deployment id này."
+  },
+  "currentVersion": {
+    "number": 10,
+    "date": "2026-12-15",
+    "description": "logo .sigil (v3) + tab favicon NQT Drive thumbnail &sz=w64.png — GAS setFaviconUrl yêu cầu URL kết thúc đuôi ảnh (v10); @8 layout gap fix"
+  },
+  "tabs": {
+    "faviconUrl": "https://drive.google.com/thumbnail?id=1R0awJETfgd7b1phCBOWOuSjwvQICZR1r&sz=w64.png",
+    "faviconNote": "drive thumbnail bắt buộc có đuôi .png trong tham số sz — dạng &sz=w64 (không đuôi) bị GAS loại âm thầm. File favicon.svg trên Drive giữ nguyên (anyone with the link)."
+  },
+  "routes": {
+    "/exec": "profile",
+    "/exec?page=experience": "experience",
+    "/exec?page=projects": "projects",
+    "/exec?case=<ibm-bpm|fund-product|larklink|minipos|nftify|future-engine>": "case study"
+  },
+  "pending": [],
+  "login": {
+    "method": "npx @google/clasp login (browser của user)",
+    "credentialsLocation": "~/.clasprc.json (ngoài repo — không copy, không đọc in token)",
+    "prerequisite": "Apps Script API bật tại https://script.google.com/home/usersettings"
+  }
+}

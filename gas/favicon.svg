@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- NQT logo mark v1 — serif N + brand dot on accent tile.
+       Static colors = favicon-safe. Header copy uses CSS variables instead. -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#876647"/>
+  <g fill="#ffffff">
+    <!-- slab serifs -->
+    <rect x="13" y="14" width="16" height="4" rx="1"/>
+    <rect x="13" y="46" width="16" height="4" rx="1"/>
+    <rect x="35" y="14" width="16" height="4" rx="1"/>
+    <rect x="35" y="46" width="16" height="4" rx="1"/>
+    <!-- stems -->
+    <rect x="15" y="14" width="9" height="36"/>
+    <rect x="37" y="14" width="9" height="36"/>
+    <!-- diagonal -->
+    <polygon points="16,18 26,18 45,46 35,46"/>
+    <!-- the dot -->
+    <circle cx="55" cy="48" r="4.25"/>
+  </g>
+</svg>

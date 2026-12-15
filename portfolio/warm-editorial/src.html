@@ -1,0 +1,1848 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Ninh Quang Thành — Business Analyst Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700&display=swap">
+<style>
+  /* ============================================================
+     Warm Editorial (v2-warm) - Lora display + Inter, warm paper palette,
+     accent bronze #876647, award red reserved for award marks.
+     Light-only edition; content column 74rem, three routed views
+     (profile · experience · projects).
+     ============================================================ */
+  :root {
+    color-scheme: light;
+
+    /* Warm Editorial — v2 palette (light-only edition). Tokens keep the shared
+       grammar; no gradients, no glow, minimal radius. Contrast computed 2026-12-15:
+       all pairs >= 4.98:1. */
+    --gutter-l: max(18px, env(safe-area-inset-left, 0px));
+    --gutter-r: max(18px, env(safe-area-inset-right, 0px));
+    --bg: #f8f7f4;
+    --surface: #ffffff;
+    --ink: #222222;
+    --text: #4b4944;
+    --muted: #66645f;
+    --accent: #876647;
+    --on-accent: #ffffff;
+    --accent-soft: #f0e9e1;
+    --line: #dcd7cf;
+    --soft: #efebe5;
+    --hero: #efebe5;
+    --dot: #dcd7cf;
+    --tcb: #c8102e;
+    --sans: "Inter", -apple-system, "Segoe UI", system-ui, sans-serif;
+    --mono: var(--sans);
+    --font-display: "Lora", Georgia, "Times New Roman", serif;
+    --shadow-1: 0 1px 2px rgb(34 34 34 / .04), 0 8px 24px rgb(34 34 34 / .05);
+    --shadow-2: 0 2px 4px rgb(34 34 34 / .05), 0 16px 40px rgb(34 34 34 / .08);
+  }
+
+
+
+  /* ---------- base ---------- */
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body {
+    margin: 0;
+    color: var(--text);
+    background: var(--bg);
+    font: 1rem/1.66 var(--sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+  ::selection { background: var(--accent-soft); }
+  h1, h2, h3, h4, h5 { margin: 0; color: var(--ink); line-height: 1.22; text-wrap: balance; }
+  h1, h2 { font-family: var(--font-display); }
+  h1 { font-size: clamp(2.45rem, 5.6vw, 4.3rem); font-weight: 600; letter-spacing: -.02em; line-height: 1.08; }
+  h2 { font-size: clamp(1.55rem, 3.1vw, 2.3rem); font-weight: 600; letter-spacing: -.02em; }
+  h3 { font-size: 1.19rem; font-weight: 650; letter-spacing: -.015em; }
+  h4 { font-size: 1rem; font-weight: 650; }
+  p { margin: .6rem 0 0; }
+  ul, ol { padding-inline-start: 1.2rem; }
+  a { color: var(--accent); text-underline-offset: .25em; }
+  a:hover { color: var(--ink); }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  img { max-width: 100%; }
+  ::marker { color: var(--muted); }
+  .container {
+    width: min(74rem, 100%);
+    margin-inline: auto;
+    padding-inline: var(--gutter-l) var(--gutter-r);
+  }
+
+  /* ---------- meta & kickers ---------- */
+  .meta {
+    margin: 0;
+    color: var(--muted);
+    font: 500 .76rem/1.5 var(--mono);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+  }
+  .kicker {
+    margin: 0 0 .55rem;
+    color: var(--accent);
+    font: 600 .74rem/1.5 var(--mono);
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+
+  /* ---------- skip link ---------- */
+  .skip-link {
+    position: absolute; top: .6rem; left: 1rem; z-index: 40;
+    padding: .6rem 1rem; background: var(--surface); color: var(--ink);
+    border: 1px solid var(--line); border-radius: .35rem;
+    transform: translateY(-180%);
+  }
+  .skip-link:focus { transform: none; }
+
+  /* ---------- header ---------- */
+  body::before {
+    content: "";
+    position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+    z-index: 45; background: color-mix(in srgb, var(--surface) 100%, transparent);
+  }
+  .site-header {
+    position: sticky;
+    top: env(safe-area-inset-top, 0px);
+    z-index: 30;
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner {
+    display: flex; align-items: center; gap: 1rem;
+    min-height: 3.9rem; padding-block: .4rem;
+  }
+  .wordmark {
+    display: inline-flex; align-items: center; gap: .6rem;
+    color: var(--ink); font-weight: 700; letter-spacing: -.01em;
+    text-decoration: none; white-space: nowrap;
+  }
+  .wordmark .dot { color: var(--accent); }
+  .wordmark .sigil {
+    display: inline-grid; place-items: center;
+    width: 1.8rem; height: 1.8rem;
+    color: var(--accent);
+    box-shadow: 0 2px 7px rgb(12 32 56 / .28);
+    transition: transform .18s, box-shadow .18s;
+  }
+  .wordmark .sigil svg { display: block; width: 100%; height: 100%; }
+  .wordmark:hover .sigil {
+    transform: translateY(-1px) rotate(-4deg);
+    box-shadow: 0 4px 11px rgb(12 32 56 / .34);
+  }
+  @media (max-width: 23rem) {
+    .wordmark .sigil { display: none; }
+  }
+  .nav { display: flex; gap: .25rem; margin-inline: auto; }
+  .nav a {
+    display: inline-flex; align-items: center; gap: .45rem;
+    min-height: 2.2rem; padding: .25rem .85rem;
+    border-radius: 999px;
+    color: var(--muted); font-weight: 600; font-size: .95rem;
+    text-decoration: none;
+    transition: background .18s, color .18s;
+  }
+  .nav a svg {
+    width: .92rem; height: .92rem;
+    stroke: currentColor; fill: none;
+    stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+    opacity: .8;
+  }
+  .nav a:hover svg, .nav a[aria-current] svg { opacity: 1; }
+  .nav a:hover { background: var(--soft); color: var(--ink); }
+  .nav a[aria-current] { background: var(--accent-soft); color: var(--accent); }
+
+  /* ---------- hero ---------- */
+  .hero {
+    border-bottom: 1px solid var(--line);
+    background: var(--hero);
+  }
+  .hero-inner {
+    padding-block: clamp(2rem, 5vw, 3.7rem) clamp(1.5rem, 3.4vw, 2.3rem);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+    gap: clamp(1.4rem, 4vw, 3.4rem);
+    align-items: center;
+  }
+  .hero .role-line {
+    margin-top: .7rem;
+    color: var(--ink);
+    font-size: clamp(1.1rem, 1.9vw, 1.4rem);
+    font-weight: 650;
+    letter-spacing: -.01em;
+  }
+  .hero .lead {
+    margin-top: .7rem;
+    max-width: 56ch;
+    font-size: clamp(1rem, 1.45vw, 1.12rem);
+  }
+  .actions { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin-top: 1.15rem; }
+  .cover-figure {
+    position: relative;
+    margin: 0;
+    min-width: 0;
+  }
+  .cover-frame {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: .35rem;
+    background: var(--surface);
+    box-shadow: var(--shadow-2);
+  }
+  .cover-frame img { display: block; width: 100%; height: auto; }
+  .cover-figure figcaption {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+    padding: .6rem .9rem;
+    border-bottom: 1px solid var(--line);
+    font: 500 .78rem/1.45 var(--mono);
+    color: var(--muted);
+  }
+  .cover-figure figcaption b {
+    color: var(--ink); font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+  }
+  .stamp {
+    position: absolute; top: -.72rem; left: -1rem;
+    display: inline-flex; align-items: center; gap: .45rem;
+    padding: .38rem .7rem;
+    border: 1px solid var(--ink); border-radius: .3rem;
+    background: var(--surface); color: var(--ink);
+    box-shadow: var(--shadow-1);
+    font: 600 .72rem/1.3 var(--mono);
+    letter-spacing: .05em; text-transform: uppercase;
+  }
+  .stamp::before { content: ""; width: .5rem; height: .5rem; border-radius: .1rem; background: var(--tcb); }
+
+  .stat-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .8rem;
+    margin-top: clamp(1.4rem, 3vw, 2.1rem);
+    padding-block: 0;
+  }
+  .stat {
+    padding: .7rem .95rem .8rem;
+    border: 1px solid var(--line);
+    border-inline-start: 3px solid var(--accent);
+    border-radius: .35rem;
+    background: color-mix(in srgb, var(--surface) 75%, transparent);
+  }
+  .stat b {
+    display: block;
+    color: var(--ink);
+    font: 700 1.35rem/1.25 var(--mono);
+    letter-spacing: -.02em;
+    font-variant-numeric: tabular-nums;
+  }
+  .stat span { display: block; margin-top: .15rem; font-size: .84rem; color: var(--muted); }
+
+  .domain-panel {
+    border-top: 1px solid var(--line);
+    padding-block: .85rem 1.05rem;
+  }
+  .domain-panel h2 { margin-bottom: .45rem; font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-family: var(--mono); }
+
+  /* ---------- sections ---------- */
+  .section { padding-block: clamp(1.6rem, 3.6vw, 2.7rem); }
+  .section + .section { border-top: 1px solid var(--line); }
+  .section h2 { margin-bottom: .8rem; }
+
+  .profile-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: clamp(1.25rem, 2.6vw, 2.25rem);
+  }
+
+  /* timeline */
+  .timeline { list-style: none; margin: .95rem 0 0; padding: 0; }
+  .timeline > li {
+    position: relative;
+    padding: 0 0 1.15rem 1.45rem;
+    border-left: 1.5px solid var(--line);
+  }
+  .timeline > li:last-child { padding-bottom: .15rem; }
+  .timeline > li::before {
+    content: "";
+    position: absolute; left: -4.5px; top: .34rem;
+    width: .66rem; height: .66rem; border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px var(--bg), 0 0 0 5.5px var(--accent-soft);
+  }
+  .timeline .meta { margin-bottom: .3rem; }
+  .timeline h3 { font-size: 1.1rem; }
+  .timeline p:not(.meta) { max-width: 64ch; font-size: .95rem; margin-top: .4rem; }
+  .arrow-link {
+    display: inline-flex; align-items: center; gap: .3rem;
+    min-height: 2.1rem;
+    margin: .7rem .4rem .1rem 0;
+    padding: .32rem .8rem;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface);
+    color: var(--accent); font-weight: 650; font-size: .85rem;
+    text-decoration: none;
+    transition: background .18s, border-color .18s, transform .18s;
+  }
+  .arrow-link .arrow { transition: transform .18s; }
+  .arrow-link:hover { background: var(--accent-soft); border-color: var(--accent); transform: translateY(-1px); }
+  .arrow-link:hover .arrow { transform: translateX(3px); }
+  .experience-link { margin-top: 1rem; }
+
+  /* capabilities */
+  .skills { display: grid; gap: 0; margin: 1.2rem 0 0; }
+  .skills > div { padding-block: .78rem; border-bottom: 1px solid var(--line); }
+  .skills > div:first-child { padding-top: .2rem; }
+  .skills dt { color: var(--ink); font-weight: 650; font-size: .96rem; }
+  .skills dd { margin: .25rem 0 0; font-size: .92rem; color: var(--text); max-width: 56ch; }
+
+  /* ---------- status chips (kept for case index + strips) ---------- */
+  .status {
+    display: inline-flex; align-items: center;
+    padding: .16rem .5rem;
+    border: 1px solid; border-radius: 999px;
+    font: 600 .67rem/1.3 var(--mono);
+    letter-spacing: .02em; text-transform: none;
+  }
+  .status.featured { color: var(--accent); border-color: var(--accent); background: transparent; }
+
+  /* ---------- editorial case index (projects view) ---------- */
+  .contents-line { margin-top: 1.05rem; color: var(--muted); font: 500 .78rem/1.6 var(--mono); letter-spacing: .04em; }
+  .case-index { margin: 1.1rem 0 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
+  .ci-row {
+    position: relative;
+    display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto;
+    gap: .45rem clamp(.9rem, 2.2vw, 1.5rem);
+    padding: .95rem .9rem;
+    border-bottom: 1px solid var(--line);
+    transition: background .18s;
+  }
+  .ci-thumb {
+    grid-column: 1; grid-row: 1 / 3;
+    width: clamp(4.6rem, 11vw, 7rem);
+    aspect-ratio: 16 / 10;
+    border: 1px solid var(--line); border-radius: .3rem;
+    background: var(--soft);
+    object-fit: cover; object-position: top center;
+    align-self: center;
+  }
+  .ci-row::before {
+    content: ""; position: absolute; inset: 0 auto 0 0;
+    width: 3px; background: var(--accent);
+    opacity: 0; transition: opacity .18s;
+  }
+  .ci-row:hover, .ci-row:focus-within { background: var(--soft); }
+  .ci-row:hover::before, .ci-row:focus-within::before { opacity: 1; }
+  .ci-main { grid-column: 2; grid-row: 1; }
+  .ci-row h3 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 600; letter-spacing: -.02em; line-height: 1.2; }
+  .ci-row .ci-main p { max-width: 58ch; font-size: .92rem; }
+  .ci-strip {
+    grid-column: 2; grid-row: 2;
+    display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .55rem;
+  }
+  .ci-strip > span:first-child {
+    color: var(--muted);
+    font: 600 .68rem/1.5 var(--mono);
+    letter-spacing: .05em; text-transform: uppercase;
+  }
+  .ci-row .arrow-link { grid-column: 3; grid-row: 1 / span 2; align-self: center; margin: 0; white-space: nowrap; }
+  .ci-demo {
+    display: inline-flex; align-items: center;
+    min-height: 2rem;
+    padding-inline: .1rem;
+    color: var(--accent); font-weight: 600; font-size: .78rem;
+    text-decoration: none;
+  }
+  .ci-demo:hover { text-decoration: underline; text-underline-offset: .25em; }
+
+  /* ---------- buttons ---------- */
+  .button {
+    display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+    min-height: 2.6rem; width: fit-content;
+    padding: .5rem .95rem;
+    border: 1px solid var(--ink); border-radius: .25rem;
+    background: var(--surface); color: var(--ink);
+    font-weight: 650; font-size: .93rem;
+    text-decoration: none; cursor: pointer;
+    transition: background .18s, color .18s, border-color .18s, transform .18s, box-shadow .18s;
+  }
+  .button .arrow { transition: transform .18s; }
+  .button:hover .arrow { transform: translateX(-3px); }
+  .button:hover { background: var(--soft); color: var(--ink); }
+  .button:active { transform: translateY(1px); }
+  .button.primary { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+  .button.primary:hover { background: var(--soft); color: var(--ink); }
+  .button.primary:active { background: var(--soft); }
+  .button.small { min-height: 2.15rem; padding: .3rem .75rem; font-size: .87rem; }
+
+  /* email copy popover */
+  .email-wrap { position: relative; display: inline-flex; }
+  .footer-links .email-trigger {
+    display: inline-flex; align-items: center;
+    min-height: 2.2rem; padding: 0;
+    border: 0; background: none; cursor: pointer;
+    color: var(--accent); font-weight: 600; text-decoration: none;
+  }
+  .footer-links .email-trigger:hover { text-decoration: underline; text-underline-offset: .25em; }
+  .email-tip {
+    position: absolute;
+    z-index: 25;
+    display: flex; align-items: center; flex-wrap: wrap;
+    gap: .4rem .55rem;
+    width: max-content; max-width: min(22rem, calc(100vw - 30px));
+    padding: .55rem .7rem;
+    border: 1px solid var(--line); border-radius: .3rem;
+    background: var(--surface);
+    box-shadow: var(--shadow-2);
+  }
+  .email-tip:not(.up) { top: calc(100% + .45rem); left: 0; }
+  .email-tip.up { top: auto; bottom: calc(100% + 2.7rem); left: auto; right: 0; }
+  /* wide screens: open the tip to the RIGHT of the Email button, in the clear zone */
+  @media (min-width: 62rem) {
+    .email-tip.up {
+      left: calc(100% - .6rem); right: auto; top: -2.5rem; bottom: auto;
+      max-width: 19rem;
+    }
+  }
+  .email-tip .addr {
+    color: var(--ink);
+    font: 500 .84rem/1.4 var(--mono);
+    word-break: break-all;
+    font-variant-numeric: tabular-nums;
+  }
+  .email-tip .copy-btn {
+    flex-shrink: 0;
+    display: inline-flex; align-items: center; gap: .3rem;
+    min-height: 1.9rem;
+    padding: .22rem .6rem;
+    border: 1px solid var(--line); border-radius: .35rem;
+    background: var(--surface); color: var(--ink);
+    cursor: pointer; font-weight: 650; font-size: .8rem;
+    transition: background .18s, border-color .18s, color .18s;
+  }
+  .email-tip .copy-btn:hover { background: var(--soft); }
+  .email-tip .copy-btn.copied { border-color: var(--accent); color: var(--accent); }
+
+  /* ---------- awards ---------- */
+  .award {
+    padding: clamp(1rem, 2.7vw, 1.5rem);
+    border: 1px solid var(--line); border-radius: .35rem;
+    background: var(--surface);
+  }
+  .award + .award { margin-top: 1.1rem; }
+  .award .meta { margin-bottom: .35rem; }
+  .award h3 { font-family: var(--font-display); font-size: clamp(1.3rem, 2.8vw, 1.75rem); font-weight: 600; letter-spacing: -.02em; }
+  .award > p { max-width: 62ch; }
+  .award-gallery {
+    display: grid; grid-template-columns: minmax(0, 2.15fr) minmax(0, 1fr);
+    gap: clamp(.9rem, 2.6vw, 1.4rem); margin-top: 1rem;
+  }
+  .award-figure { margin: 0; min-width: 0; }
+  .award-figure figcaption {
+    margin-top: .55rem;
+    color: var(--muted);
+    font: 500 .8rem/1.45 var(--mono);
+  }
+  .award-image {
+    display: block; width: 100%;
+    padding: 0; border: 1px solid var(--line); border-radius: .3rem;
+    background: var(--soft); overflow: hidden;
+    cursor: zoom-in;
+  }
+  .award-image:enabled { transition: border-color .18s, box-shadow .18s; }
+  .award-image:enabled:hover { border-color: var(--accent); }
+  .award-image img { display: block; width: 100%; height: auto; border-radius: inherit; }
+  .award-story {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center; gap: clamp(1rem, 3vw, 1.7rem);
+    margin-top: 1.4rem; padding-top: 1.4rem;
+    border-top: 1px solid var(--line);
+  }
+  .award-story h4 { margin-bottom: .35rem; }
+  .award-story ul { margin: 0; padding: 0; list-style: none; }
+  .award-story li { position: relative; padding-inline-start: 1rem; }
+  .award-story li + li { margin-top: .45rem; }
+  .award-story li::before {
+    content: ""; position: absolute; left: 0; top: .55em;
+    width: .42rem; height: .42rem; border-radius: .08rem;
+    background: var(--tcb);
+  }
+  .award-hackathon {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center; gap: clamp(1rem, 3vw, 1.7rem);
+  }
+  .award-hackathon > div > p { max-width: 48ch; }
+
+  /* credentials & education — card layout (tokens only; radius card .65rem, tile .5rem) */
+  .credentials { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .cred-card {
+    padding: clamp(1rem, 2.7vw, 1.5rem);
+    border: 1px solid var(--line); border-radius: .35rem;
+    background: var(--surface);
+  }
+  .cred-card h2 { margin-bottom: .9rem; }
+  .cred-list { display: grid; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+  .cred-list li {
+    display: flex; gap: .75rem; align-items: flex-start;
+    padding: .6rem .75rem;
+    border: 1px solid var(--line); border-radius: .3rem;
+    background: var(--soft);
+    transition: border-color .18s, transform .18s, box-shadow .18s;
+  }
+  .cred-list li:hover { border-color: var(--accent); }
+  .cred-list b { display: block; color: var(--ink); font-size: .93rem; font-weight: 650; line-height: 1.35; }
+  .cred-list .cred-issuer { display: block; margin-top: .15rem; color: var(--muted); font-size: .84rem; line-height: 1.5; }
+  .cred-note {
+    margin: .8rem 0 0;
+    padding: .5rem .7rem .5rem .8rem;
+    border-inline-start: 3px solid var(--accent-soft);
+    border-radius: .3rem;
+    background: var(--soft);
+    color: var(--muted); font-size: .86rem;
+    max-width: 46ch;
+  }
+  .cred-note b { color: var(--ink); font-weight: 650; }
+
+  /* ---------- returns ---------- */
+  .context-return { position: sticky; z-index: 15; margin-block: .6rem; }
+  .award-return { top: calc(env(safe-area-inset-top, 0px) + 4.5rem); width: fit-content; }
+  .award-return .button { box-shadow: var(--shadow-1); }
+  .award-return:not([hidden]) + .section { border-top: 1px solid var(--line); }
+  .award-return:not([hidden]) + .section h2 { scroll-margin-top: 3.2rem; }
+
+  /* ---------- experience view ---------- */
+  .experience-hero { padding-block: clamp(1.4rem, 4vw, 2.8rem); }
+  .experience-hero .button { margin-bottom: 1.2rem; }
+  .experience-hero .lead { max-width: 60ch; margin-top: .7rem; }
+  .experience-roles { display: grid; gap: .8rem; }
+  .experience-role {
+    display: grid;
+    grid-template-columns: minmax(10.5rem, .9fr) minmax(0, 3fr);
+    gap: clamp(1rem, 4vw, 2.4rem);
+    padding: clamp(.9rem, 2.6vw, 1.4rem);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
+    border-radius: .35rem;
+    background: var(--surface);
+  }
+  .experience-role h2 { font-size: clamp(1.24rem, 2.7vw, 1.6rem); letter-spacing: -.02em; }
+  .experience-role h3 {
+    margin-top: 1.1rem;
+    font: 600 .78rem/1.6 var(--mono);
+    letter-spacing: .1em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .experience-role ul { margin: .5rem 0 0; font-size: .95rem; }
+  .experience-role li + li { margin-top: .35rem; }
+  .experience-role .max { max-width: 62ch; }
+  .role-company { margin: 0; color: var(--ink); font-weight: 700; }
+  .role-period { margin-top: .3rem; }
+  .experience-role a.arrow-link { margin-top: .75rem; }
+  .experience-roles > .experience-back { justify-self: start; margin-block: .4rem; }
+
+  /* ---------- projects view ---------- */
+  .case-meta { margin: 0; }
+  .case-body {
+    display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: clamp(1.2rem, 3.5vw, 2rem);
+    padding: clamp(.95rem, 2.6vw, 1.4rem);
+    border-top: 1px solid var(--line);
+  }
+  .case-story { display: grid; gap: .85rem; align-content: start; }
+  .case-story h3 { font-size: 1.02rem; margin-bottom: .3rem; }
+  .case-story p { max-width: 64ch; }
+  .case-points { margin: .3rem 0 0; padding: 0 0 0 1.15rem; max-width: 66ch; }
+  .case-points li::marker { color: var(--accent); }
+  .case-points li { padding-block: .14rem; }
+  .case-points li b { color: var(--ink); font-weight: 650; }
+  .case-aside {
+    align-self: start;
+    padding: 1.05rem 1.15rem;
+    border: 1px solid var(--line); border-radius: .3rem;
+    background: var(--soft);
+  }
+  .case-aside h4 {
+    margin-bottom: .5rem;
+    font: 600 .72rem/1.5 var(--mono);
+    letter-spacing: .1em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .case-aside h4:not(:first-child) { margin-top: 1.25rem; }
+  .case-aside ul, .case-aside ol { margin: 0 0 0; font-size: .9rem; }
+  .case-aside li + li { margin-top: .3rem; }
+  /* development flow diagram */
+  .case-flowband {
+    grid-column: 1 / -1;
+    padding: .9rem 1.05rem 1.05rem;
+    border: 1px solid var(--line); border-radius: .3rem;
+    background: var(--soft);
+  }
+  .case-flowband h4 {
+    margin: 0 0 .55rem;
+    font: 600 .72rem/1.5 var(--mono);
+    letter-spacing: .1em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .fd-row {
+    display: flex; flex-wrap: wrap; align-items: center;
+    gap: .45rem .3rem; margin: 0; padding: 0; list-style: none;
+  }
+  .fd-step {
+    display: inline-flex; align-items: center; gap: .5rem;
+    padding: .4rem .62rem .4rem .42rem;
+    border: 1px solid var(--line); border-radius: .3rem;
+    background: var(--surface);
+    color: var(--ink); font-weight: 600; font-size: .8rem; line-height: 1.25;
+  }
+  .fd-step .n {
+    flex-shrink: 0;
+    display: grid; place-items: center;
+    width: 1.2rem; height: 1.2rem;
+    border-radius: .28rem;
+    background: var(--accent-soft); color: var(--accent);
+    font: 700 .6rem/1 var(--mono);
+  }
+  .fd-arrow { color: var(--muted); font: 600 .85rem/1 var(--mono); padding-inline: .12rem; }
+  /* case screenshot gallery */
+  .case-shots {
+    grid-column: 1 / -1;
+    display: grid; gap: .8rem;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+  .case-shot {
+    margin: 0; overflow: hidden;
+    border: 1px solid var(--line); border-radius: .3rem;
+    background: var(--surface);
+  }
+  .case-shot img { display: block; width: 100%; height: auto; }
+  .case-shot figcaption {
+    padding: .5rem .75rem;
+    border-top: 1px solid var(--line);
+    font: 500 .74rem/1.45 var(--mono);
+    color: var(--muted);
+  }
+  .case-shot figcaption b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- footer ---------- */
+  .site-footer { border-top: 1px solid var(--line); background: var(--soft); }
+  .footer-inner {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: .7rem 1.5rem; min-height: 0; padding-block: .95rem .85rem;
+  }
+  .footer-inner p { margin: 0; }
+  .footer-name { color: var(--ink); font-weight: 700; }
+  .footer-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem; }
+  .footer-nav a {
+    display: inline-flex; align-items: center; gap: .4rem;
+    min-height: 2.1rem; padding: .2rem .8rem;
+    border-radius: 999px;
+    color: var(--muted); font-weight: 600; font-size: .9rem;
+    text-decoration: none;
+    transition: background .18s, color .18s;
+  }
+  .footer-nav a:hover { background: var(--soft); color: var(--ink); }
+  .footer-nav a svg {
+    width: .9rem; height: .9rem;
+    stroke: currentColor; fill: none;
+    stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+    opacity: .8;
+  }
+  .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.1rem; }
+  .footer-sub {
+    display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .6rem;
+    margin-top: 0; padding: .65rem 0 .95rem;
+    border-top: 1px solid var(--line);
+  }
+  .footer-quick { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+  .footer-quick a {
+    display: inline-flex; align-items: center;
+    padding: .14rem .6rem;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface);
+    color: var(--muted); font-weight: 600; font-size: .78rem;
+    text-decoration: none;
+    transition: background .18s, color .18s, border-color .18s;
+  }
+  .footer-quick a:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .footer-copy { margin: 0 0 0 auto; color: var(--muted); font: 500 .78rem/1.5 var(--mono); }
+  .footer-links a {
+    display: inline-flex; align-items: center; gap: .35rem;
+    min-height: 2.2rem; font-weight: 600; text-decoration: none;
+  }
+  .footer-links a:hover { text-decoration: underline; }
+
+  /* ---------- dialog ---------- */
+  .award-dialog {
+    width: min(94vw, 72rem); max-height: 94vh;
+    margin: auto;
+    padding: .9rem;
+    border: 1px solid var(--line); border-radius: .35rem;
+    color: var(--text); background: var(--surface);
+    overscroll-behavior: contain;
+  }
+  .award-dialog::backdrop { background: rgb(2 10 20 / .8); }
+  .award-dialog header {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    margin-bottom: .75rem;
+  }
+  .award-dialog h2 { font-size: .98rem; font-weight: 650; }
+  .award-dialog img {
+    display: block; width: 100%; height: auto; max-height: 76vh;
+    object-fit: contain; margin-inline: auto;
+    border-radius: .35rem; background: var(--soft);
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 45rem) {
+    .hero-grid, .profile-grid, .case-body,
+    .award-gallery, .award-story, .award-hackathon { grid-template-columns: minmax(0, 1fr); }
+    .profile-grid { row-gap: 1.1rem; }
+    .domain-list { grid-template-columns: minmax(0, 1fr); }
+    .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .experience-role { grid-template-columns: minmax(0, 1fr); gap: .45rem; }
+    .cover-figure { max-width: 34rem; }
+    .stamp { left: -.4rem; }
+    .header-inner { gap: .5rem; }
+    .nav a { padding: .25rem .6rem; font-size: .9rem; }
+    .nav a svg { display: none; }
+    .hero-inner { padding-block: 2.1rem 1.7rem; }
+    .ci-row { grid-template-columns: auto minmax(0, 1fr); padding-inline: 0; }
+    .ci-thumb { grid-column: 1; grid-row: 1 / 4; width: 4.5rem; }
+    .ci-main { grid-column: 2; grid-row: 1; }
+    .ci-strip { grid-column: 2; grid-row: 2; }
+    .ci-row .arrow-link { grid-column: 2; grid-row: 3; justify-self: start; }
+  }
+  @media (max-width: 23rem) {
+    .header-inner { gap: .3rem; }
+    .nav { gap: .1rem; }
+    .nav a { padding: .25rem .45rem; font-size: .85rem; }
+  }
+
+  /* mid-size screens: collapse squeezed two-column layouts */
+  @media (max-width: 62rem) {
+    .profile-grid, .case-body, .experience-role { grid-template-columns: minmax(0, 1fr); }
+    .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .case-shots { grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+    .experience-role { gap: .45rem; }
+  }
+
+  /* ---------- project detail pages ---------- */
+  .case-hero {
+    border-bottom: 1px solid var(--line);
+    background: var(--hero);
+  }
+  .case-hero-inner { padding-block: clamp(1.25rem, 3.2vw, 2rem); }
+  .case-hero .case-back-to { margin-bottom: 1.05rem; }
+  .case-hero .case-meta { display: block; margin-bottom: .4rem; }
+  .case-hero h1 { font-size: clamp(1.9rem, 4.6vw, 3.1rem); }
+  .case-wrap { padding-block: clamp(1rem, 2.8vw, 1.65rem); }
+
+  /* ---------- industry experience glossary ---------- */
+  .domain-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 clamp(1.2rem, 3vw, 2rem);
+    margin: 0; padding: 0; list-style: none;
+  }
+  .domain-list li { padding: .8rem 0; border-top: 1px solid var(--line); }
+  .domain-list b { display: block; color: var(--ink); font-size: .95rem; font-weight: 650; line-height: 1.35; }
+  .domain-list span { display: block; margin-top: .25rem; color: var(--text); font-size: .9rem; line-height: 1.5; max-width: 52ch; }
+  .dc-tags { margin: .35rem 0 0; font: 600 .66rem/1.4 var(--mono); letter-spacing: .03em; color: var(--accent); }
+
+  /* ---------- experience role logos ---------- */
+  .role-logo {
+    display: block;
+    margin-bottom: .45rem;
+    max-height: 2.9rem; width: auto; max-width: 11rem;
+    padding: .3rem .55rem;
+    background: var(--surface);
+    border: 1px solid var(--line); border-radius: .3rem;
+  }
+
+  /* ---------- print ---------- */
+  @media print {
+    body { background: none; font-size: 11pt; }
+    .site-header, .site-footer, .skip-link, .actions, .cover-figure, .stat-strip,
+    .award-dialog, .context-return, .experience-link, .experience-back,
+    .role-link, .domain-panel { display: none !important; }
+    .container { width: 100%; padding: 0; }
+    .hero { background: none; border-bottom: 0; }
+    .hero-inner, .section { padding-block: .8rem; }
+    .profile-grid, .case-body, .award-gallery, .award-story, .award-hackathon,
+    .experience-role { grid-template-columns: 1fr; }
+    .ci-row, .timeline > li, .case-aside, .award-figure, .experience-role, .cred-card { break-inside: avoid; }
+    .button { border-color: #bbb; }
+    .button.primary { background: none; color: #222; }
+    a { color: inherit; text-decoration: none; }
+    .cover-figure { display: none; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+    html { scroll-behavior: auto; }
+  }
+  html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 4.8rem); }
+</style>
+<a class="skip-link" id="skip-content" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="#profile" data-route="profile"><span class="sigil" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><rect x="2" y="2" width="60" height="60" rx="14" fill="currentColor"/><g fill="var(--on-accent)"><rect x="13" y="14" width="16" height="4" rx="1"/><rect x="13" y="46" width="16" height="4" rx="1"/><rect x="35" y="14" width="16" height="4" rx="1"/><rect x="35" y="46" width="16" height="4" rx="1"/><rect x="15" y="14" width="9" height="36"/><rect x="37" y="14" width="9" height="36"/><polygon points="16,18 26,18 45,46 35,46"/><circle cx="55" cy="48" r="4.25"/></g></svg></span><span class="name" translate="no">Ninh Quang Thanh<span class="dot" aria-hidden="true">.</span></span></a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#profile" data-route="profile">Profile</a>
+      <a href="#experience" data-route="experience">Experience</a>
+      <a href="#projects" data-route="projects">Projects</a>
+    </nav>
+    <div class="header-tools">
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- ================= PROFILE ================= -->
+  <section id="profile" data-view aria-labelledby="profile-title">
+    <div class="hero">
+      <div class="container hero-inner">
+        <div class="hero-grid">
+          <div>
+            <p class="kicker">Hanoi, Vietnam · Fintech</p>
+            <h1 id="profile-title" tabindex="-1">Ninh Quang Thành</h1>
+            <p class="role-line">Business Analyst &amp; Product Manager — Fintech</p>
+            <p class="lead">I turn complex business requirements into workflows, specifications, and testable releases — and I own products through their lifecycle, from demand analysis to launch, sales, and post-launch optimization. My work spans securities and fund products, operations automation, and blockchain.</p>
+            <div class="actions">
+              <a class="button primary" href="#projects" data-route="projects">View case studies</a>
+              <a class="button" href="https://www.linkedin.com/in/ninhquangthanh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <span class="email-wrap">
+                <button class="button email-trigger" type="button" aria-expanded="false" aria-label="Show email to contact">Email</button>
+                <span class="email-tip up" hidden>
+                  <span class="addr">mr.ninhquangthanh@gmail.com</span>
+                  <button class="copy-btn" type="button" aria-live="polite">Copy</button>
+                </span>
+              </span>
+            </div>
+          </div>
+          <figure class="cover-figure">
+            <span class="stamp">Techcombank Award · 2023</span>
+            <div class="cover-frame">
+              <img src="{{IMG_COVER}}" width="1600" height="1066" alt="Ninh Quang Thành and fellow award recipients on stage with the Techcombank CEO at the 2023 ceremony" fetchpriority="high">
+            </div>
+            <figcaption><b>Techcombank · 2023</b><span>CEO Tech-Transformation Award</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="stat-strip" role="list" aria-label="Highlights">
+          <div class="stat" role="listitem"><b>Techcombank Award</b><span>CEO Tech-Transformation · 2023</span></div>
+          <div class="stat" role="listitem"><b>No. 1</b><span>IB Hackathon 2023 · AI for Fintech</span></div>
+          <div class="stat" role="listitem"><b>IBM PM</b><span>Certified IT Project Manager · the discipline behind fund product ownership</span></div>
+          <div class="stat" role="listitem"><b>Since 2017</b><span>Business analysis practice</span></div>
+        </div>
+
+        <div class="domain-panel">
+          <h2>Industry experience</h2>
+          <ul class="domain-list" role="list">
+            <li role="listitem"><b>Securities &amp; digital investing</b><span>TCInvest features — chart-based order entry, Stock Insight, and the launched all-in-one app (Kaizen).</span><p class="dc-tags">TCInvest · TradingView · Kaizen</p></li>
+            <li role="listitem"><b>Fund &amp; investment products</b><span>PM of the fund line: demand to launch, sales rollout, post-launch optimization.</span><p class="dc-tags">Open-end funds · Go-to-market · Matomo</p></li>
+            <li role="listitem"><b>Enterprise operations</b><span>Internal workflow products on core IBM BPM — planning, specs, go-live.</span><p class="dc-tags">IBM BPM · Release planning · Process design</p></li>
+            <li role="listitem"><b>Blockchain &amp; digital assets</b><span>Multi-chain NFT marketplaces, token design, and Chainlink data-feed services.</span><p class="dc-tags">NFTify · N1 · Chainlink · EVM</p></li>
+            <li role="listitem"><b>Internal tools &amp; automation</b><span>Solo-built GAS systems: live POS, a project platform, product showcases.</span><p class="dc-tags">GAS · Google Sheets · MiniPOS · AI-built</p></li>
+            <li role="listitem"><b>AI-assisted analysis &amp; prototyping</b><span>Agent workflows for research, prototyping, and faster analysis — 2023 hackathon winner.</span><p class="dc-tags">Agent workflows · Prototypes · Hackathon 1st</p></li>
+            <li role="listitem"><b>Data &amp; acceptance quality</b><span>Acceptance criteria, UAT, SQL on the warehouse, evidence-first releases.</span><p class="dc-tags">UAT · SQL · Acceptance evidence</p></li>
+            <li role="listitem"><b>Software delivery &amp; services</b><span>Outsourced delivery at VTI, multi-vendor work at Ekoios.</span><p class="dc-tags">VTI · Outsourced delivery · Agile</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="section profile-grid">
+        <section aria-labelledby="experience-title">
+          <p class="kicker">Track record</p>
+          <h2 id="experience-title" tabindex="-1">Experience</h2>
+          <ol class="timeline">
+            <li>
+              <p class="meta">Nov 2022 – Present · Techcom Securities</p>
+              <h3>Expert Business Analyst, Digital</h3>
+              <p>Grew from Expert BA into product manager for the fund product line — defining requirements for digital securities products and owning the fund product lifecycle from demand to launch and optimization.</p>
+              <a class="arrow-link role-link" id="summary-role-digital" href="#role-digital" data-route="role-digital" aria-label="See more about Expert Business Analyst, Digital">See more <span class="arrow" aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <p class="meta">Feb – Nov 2022 · Techcom Securities</p>
+              <h3>Senior Business Analyst, BPM</h3>
+              <p>Planned operations product delivery with business owners by year, quarter, and sprint, and turned their requirements into detailed specs for the IBM BPM dev team.</p>
+              <a class="arrow-link role-link" id="summary-role-bpm" href="#role-bpm" data-route="role-bpm" aria-label="See more about Senior Business Analyst, BPM">See more <span class="arrow" aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <p class="meta">2020 – Feb 2022 · Ekoios Technology</p>
+              <h3>Senior Business Analyst, Crypto &amp; Blockchain</h3>
+              <p>Senior BA at an outsource blockchain company — client deliveries end to end, plus building the company's own NFT product line (NFTify) and token advisory.</p>
+              <a class="arrow-link role-link" id="summary-role-ekoios" href="#role-ekoios" data-route="role-ekoios" aria-label="See more about Senior Business Analyst, Crypto and Blockchain">See more <span class="arrow" aria-hidden="true">→</span></a>
+            </li>
+            <li>
+              <p class="meta">2017 – 2020 · VTI Technology</p>
+              <h3>Business Analyst</h3>
+              <p>Junior BA in an outsourced IT delivery model — requirements into specs and user stories for the offshore dev team, change-request analysis, and UAT coordination with clients.</p>
+              <a class="arrow-link role-link" id="summary-role-vti" href="#role-vti" data-route="role-vti" aria-label="See more about Business Analyst at VTI">See more <span class="arrow" aria-hidden="true">→</span></a>
+            </li>
+          </ol>
+          <a class="button primary experience-link" href="#experience" data-route="experience">View detailed experience</a>
+        </section>
+        <section aria-labelledby="skills-title">
+          <p class="kicker">Toolbox</p>
+          <h2 id="skills-title">Core capabilities</h2>
+          <dl class="skills">
+            <div><dt>Discovery &amp; requirements</dt><dd>Facilitate stakeholder workshops, define scope and business rules, and document requirements through BRDs, functional specifications, and use cases.</dd></div>
+            <div><dt>Process design &amp; automation</dt><dd>Map workflow steps, approvals, and handoffs. Evaluate changes to internal workflows with operations teams using IBM BPM.</dd></div>
+            <div><dt>Customer journeys &amp; solution design</dt><dd>Sketch user flows and mockups, then review supporting data fields, API behavior, and exception paths with design and engineering.</dd></div>
+            <div><dt>Agile delivery &amp; stakeholder coordination</dt><dd>Prioritize backlogs, facilitate sprint planning and daily Scrum, and use feature demos to clarify decisions and keep teams aligned.</dd></div>
+            <div><dt>Product lifecycle &amp; growth</dt><dd>Own products from demand intake to business rollout: break requirements into work items, plan launches with sales, track adoption and experience after go-live (Matomo), and iterate on the numbers.</dd></div>
+            <div><dt>Acceptance testing &amp; data analysis</dt><dd>Write acceptance criteria, support UAT and defect review, and query data warehouses with SQL to answer business questions.</dd></div>
+            <div><dt>Product research &amp; AI-assisted workflows</dt><dd>Compare market offerings, document assumptions, prototype product flows, and use AI workflows to automate repetitive research tasks.</dd></div>
+          </dl>
+        </section>
+      </div>
+
+      <section class="section" aria-labelledby="work-title">
+        <p class="kicker">Cases &amp; prototypes</p>
+        <h2 id="work-title">Selected work</h2>
+        <ol class="case-index" role="list">
+          <li class="ci-row">
+  <img class="ci-thumb" src="{{IMG_IBM_BPM}}" alt="IBM BPM platform architecture diagram" decoding="async">
+          <div class="ci-main">
+              <h3>IBM BPM at TCBS</h3>
+              <p>Internal operations platform on core IBM BPM — delivery planning and specs for the dev team.</p>
+              <div class="ci-strip"><span>Securities operations</span><span class="status">TCBS platform</span></div>
+            </div>
+            <a class="arrow-link" id="work-ibm-bpm" href="#ibm-bpm" data-route="ibm-bpm" aria-label="Read the IBM BPM case">View case <span class="arrow" aria-hidden="true">→</span></a>
+          </li>
+          <li class="ci-row">
+            <img class="ci-thumb" src="{{IMG_FUND_2}}" alt="Fund product theme" decoding="async">
+            <div class="ci-main">
+              <h3>Fund Product Foundation</h3>
+              <p>Owned the fund product line: demand to launch, sales rollout, and post-launch optimization.</p>
+              <div class="ci-strip"><span>Securities products</span><span class="status">Product ownership</span></div>
+            </div>
+            <a class="arrow-link" id="work-fund-product" href="#fund-product" data-route="fund-product" aria-label="Read the fund product case">View case <span class="arrow" aria-hidden="true">→</span></a>
+          </li>
+          <li class="ci-row">
+            <img class="ci-thumb" src="{{IMG_LARKLINK}}" alt="Chainlink cross-chain data bridge diagram" decoding="async">
+            <div class="ci-main">
+              <h3>Larklink Feed Policy Check</h3>
+              <p>Chainlink data-feed acceptance service — policy checks, hashed evidence, on-chain attestation.</p>
+              <div class="ci-strip"><span>Blockchain integration</span><span class="status">Chainlink service</span></div>
+            </div>
+            <a class="arrow-link" id="work-larklink" href="#larklink" data-route="larklink" aria-label="Read the Larklink case">View case <span class="arrow" aria-hidden="true">→</span></a>
+          </li>
+          <li class="ci-row">
+            <img class="ci-thumb" src="{{IMG_MINIPOS}}" alt="MiniPOS Point of Sale screen with live data" decoding="async">
+            <div class="ci-main">
+              <h3 translate="no">MiniPOS</h3>
+              <p>Point-of-sale web app on Apps Script + Sheets — selling, stock, expenses, reports, live in v1.0.</p>
+              <div class="ci-strip"><span>Retail operations</span><span class="status">Live · v1.0</span><a class="ci-demo" href="https://script.google.com/macros/s/AKfycbz9NueBeBKPkma5KEbI-IhELfmHJ77y0EsfODvdyYE6jNgfScDKXK2diCf8_rqTlmbTiQ/exec" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a></div>
+            </div>
+            <a class="arrow-link" id="work-minipos" href="#minipos" data-route="minipos" aria-label="Read the MiniPOS case">View case <span class="arrow" aria-hidden="true">→</span></a>
+          </li>
+          <li class="ci-row">
+            <img class="ci-thumb" src="{{IMG_NFTIFY_2}}" alt="NFTify brand banner" decoding="async">
+            <div class="ci-main">
+              <h3 translate="no">NFTify</h3>
+              <p>Owned the client program end to end — three platforms plus the N1 token and bridge.</p>
+              <div class="ci-strip"><span>Digital assets</span><span class="status">Ekoios delivery</span><span class="status featured">Best project</span></div>
+            </div>
+            <a class="arrow-link" id="work-nftify" href="#nftify" data-route="nftify" aria-label="Read the NFTify case">View case <span class="arrow" aria-hidden="true">→</span></a>
+          </li>
+          <li class="ci-row">
+            <img class="ci-thumb" src="{{IMG_FUTURE_1}}" alt="SET-006 Donchian breakout strategy board" decoding="async">
+            <div class="ci-main">
+              <h3 translate="no">FUTURE ENGINE</h3>
+              <p>Automated Binance USDⓈ-M trading engine: 118 tests, 24/7 paper loop, live testnet stage.</p>
+              <div class="ci-strip"><span>Trading systems</span><span class="status">Live testnet</span></div>
+            </div>
+            <a class="arrow-link" id="work-future-engine" href="#future-engine" data-route="future-engine" aria-label="Read the FUTURE ENGINE case">View case <span class="arrow" aria-hidden="true">→</span></a>
+          </li>
+        </ol>
+      </section>
+
+      <div class="context-return award-return" id="award-return" hidden>
+        <a class="button" id="award-experience-back" href="#role-digital" data-route="role-digital"><span class="arrow" aria-hidden="true">←</span> Back to experience</a>
+      </div>
+
+      <section class="section" aria-labelledby="awards-title">
+        <p class="kicker">Recognition</p>
+        <h2 id="awards-title" tabindex="-1">Awards</h2>
+        <article class="award" aria-labelledby="ceo-award-title">
+          <p class="meta">Techcombank · 2023</p>
+          <h3 id="ceo-award-title">CEO Tech-Transformation Award</h3>
+          <p>Recognized as one of six honorees for contributions to digital transformation.</p>
+          <div class="award-gallery">
+            <figure class="award-figure">
+              <button class="award-image" type="button" disabled aria-label="Enlarge the CEO award ceremony photo">
+                <img src="{{IMG_COVER}}" width="1600" height="1066" alt="Ninh Quang Thành and fellow award recipients on stage with the Techcombank CEO" decoding="async">
+              </button>
+              <figcaption>On stage with the Techcombank CEO and fellow award recipients.</figcaption>
+            </figure>
+            <figure class="award-figure award-poster">
+              <button class="award-image" type="button" disabled aria-label="Enlarge the Top 6 honoree poster">
+                <img src="{{IMG_POSTER}}" width="1200" height="1699" alt="Techcombank Winners Story poster naming Ninh Quang Thành as a Top 6 honoree" decoding="async">
+              </button>
+              <figcaption>Techcombank’s Winners Story poster recognizing the Top 6 honorees.</figcaption>
+            </figure>
+          </div>
+          <div class="award-story">
+            <div>
+              <h4>Contributions highlighted at the ceremony</h4>
+              <ul>
+                <li>Developed improvements to TCInvest, including order placement from TradingView charts and the Stock Insight feature.</li>
+                <li>Owned the Kaizen initiative for TCBS’s all-in-one investment app, which was launched to customers.</li>
+                <li>Won first place in the 2023 IB Hackathon on AI for Fintech.</li>
+              </ul>
+            </div>
+            <figure class="award-figure">
+              <button class="award-image" type="button" disabled aria-label="Enlarge the stage citation photo">
+                <img src="{{IMG_CITATION}}" width="1600" height="1200" alt="Award ceremony stage displaying Ninh Quang Thành’s name and the contributions recognized by Techcombank" decoding="async">
+              </button>
+              <figcaption>The award citation shown on stage during the ceremony.</figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="award award-hackathon" aria-labelledby="hackathon-title">
+          <div>
+            <p class="meta">Techcombank · 2023</p>
+            <h3 id="hackathon-title">IB Hackathon — Champion</h3>
+            <p>First place in the 2023 competition, themed AI for Fintech.</p>
+          </div>
+          <figure class="award-figure">
+            <button class="award-image" type="button" disabled aria-label="Enlarge the IB Hackathon team photo">
+              <img src="{{IMG_HACKATHON}}" width="1500" height="1000" alt="Ninh Quang Thành with his team holding award placards at the IB Hackathon final" decoding="async">
+            </button>
+            <figcaption>Team photo at the IB Hackathon 2023 final.</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section class="section profile-grid credentials" aria-label="Credentials and education">
+        <article class="cred-card" aria-labelledby="cert-title">
+          <p class="kicker">Credentials</p>
+          <h2 id="cert-title">Certifications</h2>
+          <ul class="cred-list" role="list">
+            <li role="listitem">
+              <div><b>IBM IT Project Manager</b><span class="cred-issuer">Professional certification · IBM</span></div>
+            </li>
+            <li role="listitem">
+              <span class="dc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-workflow"/></svg></span>
+              <div><b>Scrum Master</b><span class="cred-issuer">Essence 2.0 · Agilearn</span></div>
+            </li>
+            <li role="listitem">
+              <span class="dc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-trend"/></svg></span>
+              <div><b>IT Business Analysis</b><span class="cred-issuer">Certified by BAC</span></div>
+            </li>
+          </ul>
+          <p class="cred-note">In business-analysis practice <b>since 2017</b> — these certifications formalize the same working craft.</p>
+        </article>
+        <article class="cred-card" aria-labelledby="edu-title">
+          <p class="kicker">Education</p>
+          <h2 id="edu-title">Education &amp; practice</h2>
+          <ul class="cred-list" role="list">
+            <li role="listitem">
+              <span class="dc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-edu"/></svg></span>
+              <div><b>Bachelor’s degree</b><span class="cred-issuer">National Academy of Public Administration · 2010–2014</span></div>
+            </li>
+            <li role="listitem">
+              <span class="dc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#icon-experience"/></svg></span>
+              <div><b>Business analysis practice</b><span class="cred-issuer">Continuous since 2017 — securities &amp; blockchain</span></div>
+            </li>
+          </ul>
+          <p class="cred-note">The craft grew from school into daily work — certifications on top, practice underneath.</p>
+        </article>
+      </section>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience" data-view aria-labelledby="experience-detail-title" hidden>
+    <div class="hero">
+      <div class="container hero-inner experience-hero">
+        <a class="button experience-back" href="#experience-title" data-route="experience-title"><span class="arrow" aria-hidden="true">←</span> Back to profile</a>
+        <p class="kicker">Professional history</p>
+        <h1 id="experience-detail-title" tabindex="-1">Professional experience</h1>
+        <p class="lead">Role scope and selected contributions in digital securities, product management, process management, blockchain, and software delivery.</p>
+      </div>
+    </div>
+    <div class="container section experience-roles">
+      <article class="experience-role" id="role-digital" aria-labelledby="role-digital-title">
+        <div>
+          <img class="role-logo" src="{{LOGO_TCBS}}" alt="Techcom Securities (TCBS) logo" width="324" height="170" decoding="async">
+          <p class="role-company">Techcom Securities (TCBS)</p>
+          <p class="meta role-period">Nov 2022 – Present</p>
+        </div>
+        <div>
+          <h2 id="role-digital-title">Expert Business Analyst, Digital</h2>
+          <p>Define requirements and coordinate delivery for customer-facing features on TCInvest, the securities investment platform — and since joining, my role has grown from business analysis into product management.</p>
+          <h3>Responsibilities</h3>
+          <ul>
+            <li class="max">Translate stakeholder requests into functional requirements and mockups, then review user flows, data needs, and API behavior with design and engineering.</li>
+            <li class="max">Facilitate sprint planning and daily Scrum, prioritize the backlog with stakeholders, and demo features each cycle.</li>
+            <li class="max">Use SQL on the data warehouse to answer business questions and support UAT.</li>
+          </ul>
+          <h3>Product ownership — the growth into product manager</h3>
+          <p class="max">The fund product line is where the shift happened: starting from requirement analysis, the role grew into owning the product end to end. The IBM IT Project Manager certification backs the discipline.</p>
+          <ul>
+            <li class="max"><strong>Fund Product Foundation</strong> — own the fund product life: demand intake, work breakdown into detailed items, launch planning with sales, revenue accountability.</li>
+            <li class="max">Run the post-launch loop: Matomo tracking on key journeys, experience reports, prioritized optimization for the next business target.</li>
+            <li class="max">Plan go-to-market for fund features so sales teams can sell from day one.</li>
+          </ul>
+          <h3>Selected contributions</h3>
+          <ul>
+            <li class="max">Contributed to TradingView chart-based order entry and the Stock Insight feature.</li>
+            <li class="max">Owned the Kaizen initiative for TCBS’s all-in-one investment app — launched to customers.</li>
+            <li class="max">These contributions were highlighted at the 2023 CEO Tech-Transformation Award ceremony (Top 6 honorees).</li>
+          </ul>
+          <a class="arrow-link" id="award-citation-link" href="#awards-title" data-route="awards-title">View the award citation <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="arrow-link" id="experience-fund-product" href="#fund-product" data-route="fund-product">View the fund product case <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="experience-role" id="role-bpm" aria-labelledby="role-bpm-title" hidden>
+        <div>
+          <img class="role-logo" src="{{LOGO_TCBS}}" alt="Techcom Securities (TCBS) logo" width="324" height="170" decoding="async">
+          <p class="role-company">Techcom Securities (TCBS)</p>
+          <p class="meta role-period">Feb – Nov 2022</p>
+        </div>
+        <div>
+          <h2 id="role-bpm-title">Senior Business Analyst, BPM</h2>
+          <p>Senior BA for internal operations products on the IBM Business Process Manager platform — the bridge between what the business asks for and what gets built, specified, and released.</p>
+          <h3>Delivery planning</h3>
+          <ul>
+            <li class="max">Planned the operations product roadmap with business owners by year, quarter, month, and sprint — every team knows what is coming and when.</li>
+            <li class="max">Ran feature intake and prioritization across business units, balancing demand against dev and infra capacity.</li>
+            <li class="max">Kept estimates grounded: each promise was sized against known platform patterns instead of greenfield guesses.</li>
+          </ul>
+          <h3>Specification craft</h3>
+          <ul>
+            <li class="max">Gathered requirements through stakeholder discussions, use cases, and mockups.</li>
+            <li class="max">Analyzed each feature in detail and documented a functional specification the dev team built from — business rules, states, and edge cases included.</li>
+            <li class="max">Maintained the requirements documentation and clarified scope and priorities across business and technical teams.</li>
+          </ul>
+          <h3>What this stage built</h3>
+          <p class="max">Mastery of the core BPM flows — every later operations process reuses the platform’s own patterns, keeps workflow state and audit behavior compliant, and ships on the agreed cadence.</p>
+          <a class="arrow-link" id="experience-ibm-bpm" href="#ibm-bpm" data-route="ibm-bpm">View the IBM BPM operations case <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="experience-role" id="role-ekoios" aria-labelledby="role-ekoios-title" hidden>
+        <div>
+          <img class="role-logo" src="{{LOGO_EKOIOS}}" alt="Ekoios Technology logo" width="298" height="170" decoding="async">
+          <p class="role-company">Ekoios Technology</p>
+          <p class="meta role-period">2020 – Feb 2022</p>
+        </div>
+        <div>
+          <h2 id="role-ekoios-title">Senior Business Analyst, Crypto &amp; Blockchain</h2>
+          <p>Senior BA in an outsource blockchain company — two hats on: delivered requirements for client projects with domestic and international partners, and owned the flagship NFTify client program end to end.</p>
+          <h3>Client delivery</h3>
+          <ul>
+            <li class="max">Ran requirement workshops with clients, translated business goals into BRDs, FRDs, and use cases that the offshore dev team could build from.</li>
+            <li class="max">Worked scope and estimation with project managers and dev leads — turning client asks into sized, schedulable work items and keeping change proposals tracked.</li>
+            <li class="max">Reviewed acceptance criteria with testers, kept defect discussions client-facing, and ran walkthroughs and demos through each delivery cycle.</li>
+            <li class="max">As senior, reviewed juniors' documents, coached the BA craft, and chaired the design discussions between business, design, and engineering.</li>
+          </ul>
+          <h3>Client program — NFTify</h3>
+          <ul>
+            <li class="max"><strong>NFTify</strong> — owned the flagship client program end to end: clarifying the client's idea, researching solutions, and delivering with the dev team as BA and PM.</li>
+            <li class="max">Shaped product decisions beyond specification: storefront flows, multi-chain mint and sale mechanics, and acceptance for each marketplace release.</li>
+            <li class="max">Advised and specified <strong>N1</strong>, the platform token — stores hold N1 to publish; a burn-and-mint bridge swaps it across chains.</li>
+            <li class="max">The product line grew into one of the company's top-performing product lines during my time on it.</li>
+          </ul>
+          <a class="arrow-link" id="experience-nftify" href="#nftify" data-route="nftify">View the NFTify case <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="experience-role" id="role-vti" aria-labelledby="role-vti-title" hidden>
+        <div>
+          <img class="role-logo" src="{{LOGO_VTI}}" alt="VTI Technology logo" width="160" height="160" decoding="async">
+          <p class="role-company">VTI Technology</p>
+          <p class="meta role-period">2017 – 2020</p>
+        </div>
+        <div>
+          <h2 id="role-vti-title">Business Analyst</h2>
+          <p>Junior BA in an outsourced IT delivery model — the bridge between the client's side and the offshore development team. This is where I learned the BA craft: structured requirements, precise documentation, and working across time zones.</p>
+          <h3>Responsibilities</h3>
+          <ul>
+            <li class="max">Captured business needs in requirement discussions and workshops, documented them as BRDs, functional specifications, and user stories for the offshore dev team.</li>
+            <li class="max">Analyzed change requests from the client: assess impact on scope, effort, and schedule, then record the agreed changes in versioned requirement documents.</li>
+            <li class="max">Clarified technical constraints and questions between client and dev leads — keeping scope agreements aligned on both sides.</li>
+            <li class="max">Prepared acceptance criteria and test scenarios, supported QA execution and UAT cycles with the client, tracked defects to closure.</li>
+            <li class="max">Prepared requirement walkthroughs, demos, and status updates for the client; kept minutes and action items after each session.</li>
+          </ul>
+          <h3>What this stage built</h3>
+          <p class="max">The outsource environment taught the discipline every later role relied on: writing specifications a remote team can build from without follow-up calls, and treating every requirement change as a tracked, agreed, documented event.</p>
+        </div>
+      </article>
+
+      <a class="button experience-back" href="#experience-title" data-route="experience-title"><span class="arrow" aria-hidden="true">←</span> Back to profile</a>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" data-view aria-labelledby="projects-title" hidden>
+    <div class="hero">
+      <div class="container hero-inner">
+        <p class="kicker">Selected work, in depth</p>
+        <h1 id="projects-title" tabindex="-1">Project case studies</h1>
+        <p class="lead">Six projects across securities operations, fund products, blockchain, retail systems, and trading. Pick a case to see the full picture.</p>
+        <p class="contents-line" translate="no">IBM BPM / Fund Products / Larklink / MiniPOS / NFTify / FUTURE ENGINE — 6 case studies</p>
+      </div>
+    </div>
+
+    <div class="container section overview">
+      <p class="kicker">All project work</p>
+      <h2 id="projects-grid-title" tabindex="-1">Cases at a glance</h2>
+      <ol class="case-index" role="list">
+        <li class="ci-row">
+          <img class="ci-thumb" src="{{IMG_IBM_BPM}}" alt="IBM BPM architecture diagram" decoding="async">
+          <div class="ci-main">
+            <h3>IBM BPM at TCBS</h3>
+            <p>Internal operations platform on core IBM BPM — delivery planning and specs for the dev team.</p>
+            <div class="ci-strip"><span>Securities operations</span><span class="status">TCBS platform</span></div>
+          </div>
+          <a class="arrow-link" id="pv-ibm-bpm" href="#ibm-bpm" data-route="ibm-bpm" aria-label="Open the IBM BPM case">View case <span class="arrow" aria-hidden="true">→</span></a>
+        </li>
+        <li class="ci-row">
+          <img class="ci-thumb" src="{{IMG_FUND_2}}" alt="Fund product theme" decoding="async">
+          <div class="ci-main">
+            <h3>Fund Product Foundation</h3>
+            <p>Owned the fund product line: demand to launch, sales rollout, and post-launch optimization.</p>
+            <div class="ci-strip"><span>Securities products</span><span class="status">Product ownership</span></div>
+          </div>
+          <a class="arrow-link" id="pv-fund-product" href="#fund-product" data-route="fund-product" aria-label="Open the fund product case">View case <span class="arrow" aria-hidden="true">→</span></a>
+        </li>
+        <li class="ci-row">
+          <img class="ci-thumb" src="{{IMG_LARKLINK}}" alt="Chainlink cross-chain data bridge diagram" decoding="async">
+          <div class="ci-main">
+            <h3>Larklink Feed Policy Check</h3>
+            <p>Chainlink data-feed acceptance service — policy checks, hashed evidence, on-chain attestation.</p>
+            <div class="ci-strip"><span>Blockchain integration</span><span class="status">Chainlink service</span></div>
+          </div>
+          <a class="arrow-link" id="pv-larklink" href="#larklink" data-route="larklink" aria-label="Open the Larklink case">View case <span class="arrow" aria-hidden="true">→</span></a>
+        </li>
+        <li class="ci-row">
+          <img class="ci-thumb" src="{{IMG_MINIPOS}}" alt="MiniPOS Point of Sale screen with live data" decoding="async">
+          <div class="ci-main">
+            <h3 translate="no">MiniPOS</h3>
+            <p>Point-of-sale web app on Apps Script + Sheets — selling, stock, expenses, reports, live in v1.0.</p>
+            <div class="ci-strip"><span>Retail operations</span><span class="status">Live · v1.0</span><a class="ci-demo" href="https://script.google.com/macros/s/AKfycbz9NueBeBKPkma5KEbI-IhELfmHJ77y0EsfODvdyYE6jNgfScDKXK2diCf8_rqTlmbTiQ/exec" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <a class="arrow-link" id="pv-minipos" href="#minipos" data-route="minipos" aria-label="Open the MiniPOS case">View case <span class="arrow" aria-hidden="true">→</span></a>
+        </li>
+        <li class="ci-row">
+          <img class="ci-thumb" src="{{IMG_NFTIFY_2}}" alt="NFTify brand banner" decoding="async">
+          <div class="ci-main">
+            <h3 translate="no">NFTify</h3>
+            <p>Owned the client program end to end — three platforms plus the N1 token and bridge.</p>
+            <div class="ci-strip"><span>Digital assets</span><span class="status">Launched 2021</span><span class="status featured">Best project</span></div>
+          </div>
+          <a class="arrow-link" id="pv-nftify" href="#nftify" data-route="nftify" aria-label="Open the NFTify case">View case <span class="arrow" aria-hidden="true">→</span></a>
+        </li>
+        <li class="ci-row">
+          <img class="ci-thumb" src="{{IMG_FUTURE_1}}" alt="SET-006 Donchian breakout strategy board" decoding="async">
+          <div class="ci-main">
+            <h3 translate="no">FUTURE ENGINE</h3>
+            <p>Automated Binance USDⓈ-M trading engine: 118 tests, 24/7 paper loop, live testnet stage.</p>
+            <div class="ci-strip"><span>Trading systems</span><span class="status">Live testnet</span></div>
+          </div>
+          <a class="arrow-link" id="pv-future-engine" href="#future-engine" data-route="future-engine" aria-label="Open the FUTURE ENGINE case">View case <span class="arrow" aria-hidden="true">→</span></a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+<section class="case-detail" id="ibm-bpm" data-view aria-labelledby="case-ibm-bpm-title" hidden>
+    <div class="hero case-hero">
+      <div class="container case-hero-inner">
+        <a class="button small case-back-to" href="#projects" data-route="projects"><span class="arrow" aria-hidden="true">←</span> Back to all projects</a>
+        <p class="meta case-meta">Techcom Securities · Core BPM · Production workflows</p>
+        <h1 id="case-ibm-bpm-title" tabindex="-1">Running operations on core IBM BPM</h1>
+      </div>
+    </div>
+    <div class="container case-wrap">
+<div class="case-body">
+          <div class="case-flowband" aria-label="Product development flow for the IBM BPM case">
+            <h4>Development flow</h4>
+            <ol class="fd-row">
+              <li class="fd-step"><span class="n">01</span>Plan with business (yr · qtr · sprint)</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">02</span>Intake &amp; analyze requirements</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">03</span>Functional specification</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">04</span>Build on BPM core + review</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">05</span>Cutover &amp; go-live</li>
+            </ol>
+          </div>
+          <div class="case-shots">
+            <figure class="case-shot">
+              <img src="{{IMG_IBM_BPM}}" width="1498" height="1047" alt="IBM Business Process Manager v8 architecture diagram showing Process Server, Core BPM services, and Process Center tooling" decoding="async">
+              <figcaption><b>IBM Business Process Manager v8</b> — the platform architecture TCBS operations products run on: Process Server, Core BPM services, and Process Center tooling.</figcaption>
+            </figure>
+          </div>
+          <div class="case-story">
+            <section><h3>Business context</h3><ul class="case-points"><li>TCBS runs the products behind its internal operations on a core IBM BPM platform.</li><li>The dev team builds backend and frontend directly on the BPM core; infrastructure owns the environments and go-live.</li><li>Every operations feature the business asks for is planned, built, and released through this one platform.</li></ul></section>
+            <section><h3>My role</h3><ul class="case-points"><li>Plan product delivery with business owners <b>by year, quarter, month, and sprint</b> — every team knows what is coming and when.</li><li>Analyze each feature’s business requirements in detail and document them as <b>functional specifications</b> the dev team builds from.</li><li>Full-scope BA work in the CCBA sense: elicitation, business rules, process mapping, functional documentation, and acceptance support.</li><li>On a platform where a misunderstood requirement costs a full release cycle.</li></ul></section>
+            <section><h3>What I bring to it</h3><ul class="case-points"><li>Mastering the core flows: each new operations process reuses the platform’s own patterns instead of inventing parallel ones.</li><li>Keeps workflow state, audit behavior, and compliance consistent.</li><li>Keeps estimates realistic for the dev and infra teams.</li></ul></section>
+            <section><h3>Implementation &amp; acceptance</h3><ul class="case-points"><li>Hand the dev team functionally complete specifications per release.</li><li>Walk through edge cases with the dev team <b>before</b> build starts.</li><li>Review delivered behavior against the spec.</li><li>Support the environment handover that infra manages for go-live.</li></ul></section>
+            <section><h3>Outcome &amp; evidence</h3><ul class="case-points"><li>Operations products keep shipping on the planned yearly, quarterly, and sprint cadence.</li><li>Workflows and metrics are internal to TCBS — the case describes the working model rather than public numbers.</li><li>A redacted process flow and sample specification can be shared in conversation.</li></ul></section>
+          </div>
+          <aside class="case-aside" aria-labelledby="bpm-flow-title">
+            <h4 id="bpm-flow-title">Artifacts I own</h4>
+            <ul><li>Delivery plan per planning horizon</li><li>Functional specifications and business rules</li><li>Edge-case reviews and acceptance support</li></ul>
+          </aside>
+        </div>
+    </div>
+  </section>
+
+<section class="case-detail" id="fund-product" data-view aria-labelledby="case-fund-product-title" hidden>
+    <div class="hero case-hero">
+      <div class="container case-hero-inner">
+        <a class="button small case-back-to" href="#projects" data-route="projects"><span class="arrow" aria-hidden="true">←</span> Back to all projects</a>
+        <p class="meta case-meta">Techcom Securities · Fund products · Product ownership</p>
+        <h1 id="case-fund-product-title" tabindex="-1">Fund Product Foundation</h1>
+      </div>
+    </div>
+    <div class="container case-wrap">
+<div class="case-body">
+          <div class="case-flowband" aria-label="Product development flow for the fund product case">
+            <h4>Development flow</h4>
+            <ol class="fd-row">
+              <li class="fd-step"><span class="n">01</span>Demand intake</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">02</span>Analysis &amp; work breakdown</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">03</span>Build &amp; launch preparation</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">04</span>Sales rollout + revenue</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">05</span>Matomo experience tracking</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">06</span>Optimize → next cycle</li>
+              <li class="fd-arrow" aria-hidden="true">↺</li>
+            </ol>
+          </div>
+          <div class="case-shots">
+            <figure class="case-shot">
+              <img src="{{IMG_FUND_2}}" width="1920" height="1080" alt="FUND letter dice stacked on gold coin piles" decoding="async">
+              <figcaption><b>Fund Product Foundation</b> — case theme: open-end fund products and their distribution journeys.</figcaption>
+            </figure>
+            <figure class="case-shot">
+              <img src="{{IMG_FUND_1}}" width="1600" height="1067" alt="FUND blocks on ascending stacks of coins" decoding="async">
+              <figcaption><b>Product theme</b> — growth of the fund product line across launch cycles.</figcaption>
+            </figure>
+            <figure class="case-shot">
+              <img src="{{IMG_FUND_3}}" width="710" height="399" alt="Illustration of investors putting money into a shared fund" decoding="async">
+              <figcaption><b>Distribution</b> — investor demand flowing into the fund, the demand the product serves.</figcaption>
+            </figure>
+          </div>
+          <div class="case-story">
+            <section><h3>Business context</h3><ul class="case-points"><li>TCBS distributes fund products to investors.</li><li>Each fund feature has to move from a business demand to a <b>launched, sellable product</b>.</li><li>The path crosses analysis, build, business rollout, and what happens after go-live — with <b>revenue</b> as the measure of whether it worked.</li></ul></section>
+            <section><h3>My role as product manager</h3><ul class="case-points"><li>Own the lifecycle <b>end to end</b>.</li><li>Analyze incoming business requirements and break them into detailed work items.</li><li>Decide with design and engineering what gets built, and in what order.</li><li>Prepare the business rollout so sales teams can actually sell the feature — carrying responsibility for the sales results it produces.</li></ul></section>
+            <section><h3>After go-live</h3><ul class="case-points"><li>Place <b>Matomo tracking</b> on the key customer journeys.</li><li>Use the numbers to prioritize fixes and optimize for the next business target.</li><li>Treat each fund roll-out as a loop: demand → analysis → build → launch → measure → optimize.</li></ul></section>
+            <section><h3>Domain depth</h3><ul class="case-points"><li>Fluent in fund business rules and distribution journeys.</li><li>Challenges requirements as they arrive, instead of passing them through.</li><li>Translates them into precise work items for design, engineering, and sales.</li></ul></section>
+            <section><h3>Outcome &amp; evidence</h3><ul class="case-points"><li>Fund products keep launching to customers; post-launch tracking feeds continuous optimization.</li><li>Details are internal to TCBS — the case describes the ownership model rather than public numbers.</li></ul></section>
+          </div>
+          <aside class="case-aside" aria-labelledby="fund-evidence-title"><h4 id="fund-evidence-title">Artifacts I own</h4>
+            <ul><li>Requirements breakdown and work items</li><li>Rollout and sales enablement plan</li><li>Post-launch experience reports</li></ul>
+          </aside>
+        </div>
+    </div>
+  </section>
+
+<section class="case-detail" id="larklink" data-view aria-labelledby="case-larklink-title" hidden>
+    <div class="hero case-hero">
+      <div class="container case-hero-inner">
+        <a class="button small case-back-to" href="#projects" data-route="projects"><span class="arrow" aria-hidden="true">←</span> Back to all projects</a>
+        <p class="meta case-meta">Blockchain · Chainlink Data Feeds · Ethereum</p>
+        <h1 id="case-larklink-title" tabindex="-1">Larklink Feed Policy Check</h1>
+      </div>
+    </div>
+    <div class="container case-wrap">
+<div class="case-body">
+          <div class="case-flowband" aria-label="Product delivery flow for the Larklink case">
+            <h4>Development flow</h4>
+            <ol class="fd-row">
+              <li class="fd-step"><span class="n">01</span>Intake: policy + API key</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">02</span>Read live feed (RPC)</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">03</span>Policy eval — 4 outcomes</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">04</span>Evidence &amp; report (SHA-256)</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">05</span>On-chain attestation</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">06</span>Escrow payout (MetaMask)</li>
+            </ol>
+          </div>
+          <div class="case-shots">
+            <figure class="case-shot">
+              <img src="{{IMG_LARKLINK}}" width="1600" height="855" alt="Diagram of Chainlink as the data bridge between a private blockchain and a real-world-asset blockchain" decoding="async">
+              <figcaption><b>The network Larklink depends on</b> — Chainlink's runtime connecting private and real-world-asset chains; Larklink verifies how client applications consume its data feeds.</figcaption>
+            </figure>
+          </div>
+          <div class="case-story">
+            <section><h3>Business context</h3><ul class="case-points"><li>Apps on Chainlink Data Feeds assume the feed is fresh, correctly configured, and denominated as the business expects.</li><li>Those assumptions usually go unchecked until something breaks in production.</li><li>Larklink verifies, <b>before launch</b>, how a client’s application consumes a live Chainlink feed — and documents the answer with evidence.</li></ul></section>
+            <section><h3>How the check works</h3><ul class="case-points"><li>Reads the live feed over RPC — pilot: the ETH/USD proxy on Ethereum mainnet.</li><li>Validates against a <b>versioned policy</b>: source, contract address, units and decimals, freshness window (heartbeat + grace period).</li><li>Each run lands in one of four defined outcomes: meets policy, stale, configuration mismatch, invalid data.</li><li>"Does it pass" is never a judgment call.</li></ul></section>
+            <section><h3>Evidence, end to end</h3><ul class="case-points"><li>Each run writes a pending → observation → evidence chain — every artifact hashed with <b>SHA-256</b>.</li><li>Delivered report: signed-off PDF, JSON twin, acceptance-criteria appendix covering four controlled scenarios (valid, stale, RPC failure, config mismatch).</li><li>Report manifest recorded on-chain through a verification contract — the audit trail cannot be invented after the fact.</li></ul></section>
+            <section><h3>Settlement, not just a PDF</h3><ul class="case-points"><li>Client deposits into an escrow contract when the engagement starts.</li><li>Payout released by paired <b>EIP-712 signatures signed in MetaMask</b>.</li><li>Rehearsed locally: a full payout against a mock USDT, from deposit to wallet release.</li></ul></section>
+            <section><h3>Honest staging</h3><ul class="case-points"><li>Full dress rehearsal ran on a local chain.</li><li>Sepolia runbook with preflighted gas budget is in the repository — public testnet deployment deliberately pending a go decision.</li><li>Live-chain usage is already real in one direction: reads production Chainlink data on Ethereum mainnet as its primary input.</li></ul></section>
+          </div>
+          <aside class="case-aside" aria-labelledby="lark-evidence-title"><h4 id="lark-evidence-title">Evidence in the repo</h4>
+            <ul><li>AC-23 acceptance matrix, four scenarios</li><li>SHA-256 evidence chain and manifest</li><li>Sepolia runbook and gas-budget preflight</li></ul>
+          </aside>
+        </div>
+    </div>
+  </section>
+
+<section class="case-detail" id="minipos" data-view aria-labelledby="case-minipos-title" hidden>
+    <div class="hero case-hero">
+      <div class="container case-hero-inner">
+        <a class="button small case-back-to" href="#projects" data-route="projects"><span class="arrow" aria-hidden="true">←</span> Back to all projects</a>
+        <p class="meta case-meta">Client project · Google Apps Script · v1.0 live</p>
+        <h1 id="case-minipos-title" tabindex="-1" translate="no">MiniPOS</h1>
+      </div>
+    </div>
+    <div class="container case-wrap">
+<div class="case-body">
+          <div class="case-flowband" aria-label="Product development flow for the MiniPOS case">
+            <h4>Development flow</h4>
+            <ol class="fd-row">
+              <li class="fd-step"><span class="n">01</span>Client needs &amp; scoping</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">02</span>App design (9 views · 22 functions)</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">03</span>Build on GAS + Sheets</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">04</span>Demo data &amp; store config</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">05</span>Deploy live — v1.0</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">06</span>Daily selling → v1.1 list</li>
+            </ol>
+          </div>
+          <div class="case-shots">
+            <figure class="case-shot">
+              <img src="{{IMG_MINIPOS}}" width="1350" height="538" alt="MiniPOS Point of Sale screen with live data: product grid with prices and stock, cart panel with discounts, and cash, transfer, or MoMo payments" decoding="async">
+              <figcaption><b>Point of Sale — live data.</b> Searchable product grid with prices and stock levels; cart with discounts; checkout by cash, bank transfer, or MoMo. The sidebar carries the full loop — Dashboard, Orders, Products, Stock In, Expenses, Customers, Reports, Settings.</figcaption>
+            </figure>
+          </div>
+          <div class="case-story">
+            <section><h3>Business context</h3><ul class="case-points"><li>A small retail client needs sales, stock, and cash in one tool.</li><li>No servers, no software licenses, no IT budget.</li><li>Built entirely on infrastructure they already own: a Google Apps Script web app with <b>Google Sheets</b> as the database — deployed live as v1.0.</li></ul></section>
+            <section><h3>System shape</h3><ul class="case-points"><li>Single-page app: <b>nine views</b> served by <b>twenty-two Apps Script functions</b> over the Sheets data layer.</li><li>Dashboard: revenue and profit for today and the month, recent orders, low-stock alert.</li><li>Selling: searchable product grid → cart with discounts → confirmed checkout.</li></ul></section>
+            <section><h3>Feature inventory</h3><ul class="case-points"><li>Payments recorded by cash, bank transfer, or <b>MoMo</b>.</li><li>Products: name, SKU, category, unit, purchase and selling prices, stock tracking.</li><li>Stock-in: multi-line receipts with supplier notes and a full history.</li><li>Expenses by category — rent, utilities, payroll, shipping, marketing.</li><li>Customers recorded with phone and address.</li><li>Reports: revenue, orders, average order value, payments by method, daily sales chart.</li><li>Settings: store profile, configurable low-stock threshold, and a <b>demo-data generator</b> (sample products + a week of orders) for a safe trial.</li></ul></section>
+            <section><h3>Why Apps Script + Sheets</h3><ul class="case-points"><li><b>Zero infrastructure cost</b> — the client’s existing Google account is the server.</li><li>Google Sheets is the database — the owner can also open it directly and read every order.</li><li>Updates ship instantly: refresh the browser and the app is new — nothing to install at the counter.</li><li>The setup screen grows a trial store from sample data, so new staff practice safely before selling.</li></ul></section>
+            <section><h3>Business value delivered</h3><ul class="case-points"><li>One tool replaces the paper notebook, the wall calculator, and the separate order ledger.</li><li>Revenue and profit for today and the month are visible before the day starts.</li><li>Low-stock alerts cut the empty-shelf moments mid-shift.</li><li>Daily sales charts turn “cash register talk” into decisions — what to stock, when to restock.</li></ul></section>
+            <section><h3>Review honesty</h3><ul class="case-points"><li>Login is a stored user without enforcement.</li><li>Barcode field is captured but not yet searched.</li><li>Some validation still runs client-side only.</li><li>These mark the <b>v1.1 list</b> — none blocks the daily selling loop the client depends on.</li></ul></section>
+          </div>
+          <aside class="case-aside" aria-labelledby="pos-scope-title"><h4 id="pos-scope-title">System facts</h4>
+            <ul><li>Nine views, twenty-two server functions</li><li>Google Sheets as the database layer</li><li>Payments by cash, transfer, or MoMo</li><li>Demo-data generator for safe onboarding</li><li>Deployed live on Apps Script, v1.0</li></ul>
+            <p class="max" style="margin-top:.8rem"><a href="https://script.google.com/macros/s/AKfycbz9NueBeBKPkma5KEbI-IhELfmHJ77y0EsfODvdyYE6jNgfScDKXK2diCf8_rqTlmbTiQ/exec" target="_blank" rel="noopener noreferrer" id="minipos-live-link">Open the live app <span aria-hidden="true">↗</span></a></p>
+          </aside>
+        </div>
+    </div>
+  </section>
+
+<section class="case-detail" id="nftify" data-view aria-labelledby="case-nftify-title" hidden>
+    <div class="hero case-hero">
+      <div class="container case-hero-inner">
+        <a class="button small case-back-to" href="#projects" data-route="projects"><span class="arrow" aria-hidden="true">←</span> Back to all projects</a>
+        <p class="meta case-meta">Ekoios · Digital assets · Client program 2020–2021 · Launched July 2021 <span class="status featured">Best project</span></p>
+        <h1 id="case-nftify-title" tabindex="-1" translate="no">NFTify</h1>
+      </div>
+    </div>
+    <div class="container case-wrap">
+<div class="case-body">
+          <div class="case-flowband" aria-label="Product development flow for the NFTify case">
+            <h4>Development flow</h4>
+            <ol class="fd-row">
+              <li class="fd-step"><span class="n">01</span>Clarify the client's idea</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">02</span>Research solutions &amp; stacks</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">03</span>Three-platform architecture</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">04</span>Specs &amp; multi-chain build</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">05</span>N1 economics + bridge</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">06</span>July 2021 launch &amp; support</li>
+            </ol>
+          </div>
+          <div class="case-shots">
+            <figure class="case-shot">
+              <img src="{{IMG_NFTIFY_1}}" width="1876" height="938" alt="NFTify product homepage: your own NFT marketplace without coding, with platform statistics" decoding="async">
+              <figcaption><b>Product page (nftify.network)</b> — no-code marketplace creation, with the platform's own stats: $18M transaction volume, 13K+ businesses built, 500K+ NFTs listed.</figcaption>
+            </figure>
+            <figure class="case-shot">
+              <img src="{{IMG_NFTIFY_2}}" width="618" height="323" alt="NFTify brand banner: the No.1 NFT marketplace solution" decoding="async">
+              <figcaption><b>NFTify brand</b> — "The No.1 NFT Marketplace Solution", the program I owned as BA and PM.</figcaption>
+            </figure>
+          </div>
+          <div class="case-story">
+            <section><h3>Business context</h3><ul class="case-points"><li>2021 NFT wave: clients wanted the "Shopify" of Web 3 — somewhere to create NFTs, sell them, and manage buyers.</li><li>A client engaged Ekoios to run exactly that business — and I owned the program end to end, from idea clarity to launch.</li><li>No-code marketplaces on <b>Ethereum, BNB Chain, and Polygon</b> — with <b>NFTify launching in July 2021</b>, right at the trend peak.</li><li>Delivery ran close to a full year (2020–2021) — a large scope on technology the whole team was still learning.</li></ul></section>
+            <section><h3>Three platforms, one program</h3><ul class="case-points"><li><b>Store owner site</b> — clients sign up as admin, open a storefront (Shopify-like), create NFTs, and publish when ready.</li><li>Publishing is explicit: the <b>public button</b> fires only when the collection is ready and the <b>gas fee</b> is topped up.</li><li><b>Customer storefronts</b> — each client’s public site, where buyers purchase the store’s NFTs.</li><li><b>Internal admin</b> — store management, owner support, marketing campaigns, and <b>revenue reporting</b>.</li><li>Core selling point: multi-chain — minted on whichever network the client’s community used.</li></ul></section>
+            <section><h3>What the platform does</h3><ul class="case-points"><li>No-code storefront builder: themes, custom domains.</li><li>Contract import, or bulk upload up to <b>1,000 NFTs</b>.</li><li>Sales mechanics: whitelists, discount codes, mystery boxes.</li><li>Payments: native tokens, stablecoins, fiat on-ramp; gasless payments and lazy minting keep mint friction low.</li><li>Built-in analytics carry the marketing loop.</li><li>Today (platform’s own page): <b>$18M</b> transaction volume, <b>13K+ storefronts</b> on Ethereum, BNB Chain, and Polygon.</li></ul></section>
+            <section><h3>My role — full ownership</h3><ul class="case-points"><li>BA and PM on the same mandate — one owner from intake to post-launch operations.</li><li>Clarified the client’s idea into a concrete <b>three-platform product scope</b>.</li><li>Researched solutions and stacks before AI tooling existed — chain selection, marketplace features, token economics.</li><li>Translated the research into functional specifications and use cases the dev team built from.</li><li>Reviewed test cases against acceptance criteria with the QA team.</li></ul></section>
+            <section><h3>N1: platform token and cross-chain bridge</h3><ul class="case-points"><li>Advised and specified <b>N1</b>, the token that runs store operations across the platform.</li><li>Stores hold <b>N1 to publish</b> a collection; whenever gas is due, N1 converts to the network token (ETH, BNB…).</li><li>Specified the <b>burn-and-mint bridge</b>: a swap burns N1 on the source chain and mints the matching amount on the destination chain.</li><li>Each network's gas rules are enforced — every swap carries the prescribed network fee.</li></ul></section>
+            <section><h3>Outcome</h3><ul class="case-points"><li>Marketplaces ran for clients across Ethereum, BNB Chain, and Polygon — from idea clarity to live token sales.</li><li>The platform line became one of Ekoios' <b>top-performing product lines</b> during that period.</li><li>The combination this case demonstrates: platform analysis + blockchain fluency + token economics + delivery ownership.</li></ul></section>
+          </div>
+          <aside class="case-aside" aria-labelledby="nft-outputs-title"><h4 id="nft-outputs-title">Artifacts I own</h4>
+            <ul>
+              <li>Client idea framing and product requirements</li>
+              <li>Solution research: chains, features, token economics</li>
+              <li>Functional specifications and use cases</li>
+              <li>Acceptance criteria and test-case reviews</li>
+              <li>N1 economics and burn-and-mint bridge specification</li>
+            </ul>
+            <p class="max" style="margin-top:.8rem"><a href="https://nftify.network/" target="_blank" rel="noopener noreferrer" id="nftify-site-link">Explore the product at nftify.network <span aria-hidden="true">↗</span></a></p>
+          </aside>
+        </div>
+    </div>
+  </section>
+
+<section class="case-detail" id="future-engine" data-view aria-labelledby="case-future-engine-title" hidden>
+    <div class="hero case-hero">
+      <div class="container case-hero-inner">
+        <a class="button small case-back-to" href="#projects" data-route="projects"><span class="arrow" aria-hidden="true">←</span> Back to all projects</a>
+        <p class="meta case-meta">Trading systems · Binance USDⓈ-M · Live testnet</p>
+        <h1 id="case-future-engine-title" tabindex="-1" translate="no">FUTURE ENGINE</h1>
+      </div>
+    </div>
+    <div class="container case-wrap">
+<div class="case-body">
+          <div class="case-flowband" aria-label="Development flow for the FUTURE ENGINE case">
+            <h4>Development flow</h4>
+            <ol class="fd-row">
+              <li class="fd-step"><span class="n">01</span>Strategy specification</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">02</span>Engine build (118 tests)</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">03</span>24/7 paper loop</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">04</span>Testnet live orders</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">05</span>Weekly journal review</li>
+              <li class="fd-arrow" aria-hidden="true">→</li>
+              <li class="fd-step"><span class="n">06</span>Iterate / retire on evidence</li>
+              <li class="fd-arrow" aria-hidden="true">↺</li>
+            </ol>
+          </div>
+          <div class="case-shots">
+            <figure class="case-shot">
+              <img src="{{IMG_FUTURE_2}}" width="1440" height="1598" alt="FUTURE ENGINE decision pipeline diagram: market data through regime, setup, entry, AI orchestrator, risk, capital, and execution engines to monitoring and weekly review" decoding="async">
+              <figcaption><b>Decision pipeline</b> — the twelve-layer architecture. AI orchestrates only as a recommend-only layer; risk and capital engines stand between AI and any real order, with a human approval gate at the bottom.</figcaption>
+            </figure>
+            <figure class="case-shot">
+              <img src="{{IMG_FUTURE_1}}" width="1440" height="900" alt="SET-006 Donchian breakout setup diagram with entry, stop-loss, take-profit levels and confirmation gates" decoding="async">
+              <figcaption><b>SET-006 — Donchian breakout</b> — the flagship strategy as a spec board: entry at the 20-bar high, stop and partial-take levels, and four confirmation gates that must all pass before any buy-in.</figcaption>
+            </figure>
+          </div>
+          <div class="case-story">
+            <section><h3>Business context</h3><ul class="case-points"><li>Manual futures trading does not survive 24/7 markets: hesitation, fatigue, and unmanaged risk turn into losses.</li><li><b>FUTURE ENGINE</b>: an automated trading system for Binance USDⓈ-M perpetual futures.</li><li>Risk-first, trend-following philosophy — trades both directions, runs around the clock on a VPS.</li></ul></section>
+            <section><h3>Architecture</h3><ul class="case-points"><li><b>Twelve-layer pipeline</b>: market data (WebSocket + REST reconciliation) → regime → setup → entry.</li><li>AI-assisted strategy selection — recommend-only, never sends orders.</li><li>Risk and capital engines decide position size <b>before</b> anything touches the exchange.</li><li>Execution → position monitoring → append-only journal → weekly review.</li><li>Strategy logic is pure code shared between paper engine and backtest — live behavior and tests can never drift apart.</li></ul></section>
+            <section><h3>Implementation &amp; acceptance</h3><ul class="case-points"><li><b>118 unit tests</b> before anything real is risked.</li><li>24/7 paper-trade loop with Telegram reporting: heartbeats, fund snapshots, daily and weekly summaries, trade events.</li><li>Live engine on Binance <b>testnet</b> places real orders; SL/TP managed through conditional orders.</li><li>Dry-run default until explicitly enabled.</li></ul></section>
+            <section><h3>Honest measurement</h3><ul class="case-points"><li>The old backtest showed a comfortable edge for the flagship Donchian breakout strategy.</li><li>Investigation found a <b>short-side exit bug</b> that had inflated results roughly <b>7×</b>.</li><li>Recomputed with fixed logic and real funding costs: the remaining edge was <b>marginal</b>.</li><li>Instead of protecting the old story, the strategy was re-classed as unproven — data decides, not attachment.</li></ul></section>
+            <section><h3>Outcome &amp; evidence</h3><ul class="case-points"><li>Paper loop runs continuously; testnet stage verified end to end.</li><li>Engine/backtest replay parity: <b>100%</b>.</li><li>Strategy mandates, revalidation reports, and design decisions live in the repository alongside the code.</li></ul></section>
+          </div>
+          <aside class="case-aside" aria-labelledby="future-evidence-title">
+            <h4 id="future-evidence-title">Evidence in the repo</h4>
+            <ul><li>Engine/backtest replay parity report</li><li>Re-validated strategy report with real funding</li><li>Deploy runbooks for VPS and testnet</li></ul>
+          </aside>
+        </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <p><span class="footer-name" translate="no">Ninh Quang Thành</span> · <span class="meta" style="text-transform:none;letter-spacing:0">Business Analyst &amp; Product Manager · Hanoi, Vietnam</span></p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#profile" data-route="profile">Profile</a>
+        <a href="#experience" data-route="experience">Experience</a>
+        <a href="#projects" data-route="projects">Projects</a>
+      </nav>
+      <div class="footer-links">
+      <span class="email-wrap">
+        <button class="email-trigger" type="button" aria-expanded="false" aria-label="Show email to contact">Email</button>
+        <span class="email-tip up" hidden>
+          <span class="addr">mr.ninhquangthanh@gmail.com</span>
+          <button class="copy-btn" type="button" aria-live="polite">Copy</button>
+        </span>
+      </span>
+      <a href="https://www.linkedin.com/in/ninhquangthanh/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="footer-sub">
+      <nav class="footer-quick" aria-label="Project quick links">
+        <a href="#ibm-bpm" data-route="ibm-bpm">IBM BPM</a>
+        <a href="#fund-product" data-route="fund-product">Fund Products</a>
+        <a href="#larklink" data-route="larklink">Larklink</a>
+        <a href="#minipos" data-route="minipos">MiniPOS</a>
+        <a href="#nftify" data-route="nftify">NFTify</a>
+        <a href="#future-engine" data-route="future-engine">FUTURE ENGINE</a>
+      </nav>
+      <p class="footer-copy">© 2026 Ninh Quang Thành</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="award-dialog" aria-labelledby="award-dialog-title">
+  <header>
+    <h2 id="award-dialog-title">Award photo</h2>
+    <form method="dialog"><button class="button small">Close</button></form>
+  </header>
+  <img alt="">
+</dialog>
+
+<script>
+  (() => {
+    'use strict';
+
+
+    /* ---------- router ---------- */
+    const views = Array.from(document.querySelectorAll('[data-view]'));
+    const projectViews = new Set(Array.from(document.querySelectorAll('.case-detail')).map((el) => el.id));
+    const roleLinks = new Map(Array.from(document.querySelectorAll('.role-link'), (link) => [link.dataset.route, link]));
+    const roleDetails = document.querySelectorAll('.experience-role');
+    const experienceBackLinks = document.querySelectorAll('.experience-back');
+    const awardReturn = document.getElementById('award-return');
+    const awardBackLink = document.getElementById('award-experience-back');
+    const gasHistory = window.google?.script?.history;
+    let activeRoute;
+    let roleReturnPosition;
+    let awardOrigin;
+
+    function renderRoute(route, moveFocus = false, navigation = {}) {
+      const isProjectView = projectViews.has(route);
+      const isProjects = route === 'projects' || isProjectView;
+      const roleLink = roleLinks.get(route);
+      const isExperience = route === 'experience' || Boolean(roleLink);
+      const currentView = isProjectView ? document.getElementById(route)
+        : isProjects ? document.getElementById('projects')
+        : isExperience ? document.getElementById('experience')
+        : document.getElementById('profile');
+      activeRoute = route;
+      roleReturnPosition = roleLink ? navigation.roleOrigin : undefined;
+      awardOrigin = route === 'awards-title' ? navigation.awardOrigin : undefined;
+      awardReturn.hidden = !awardOrigin;
+      if (awardOrigin) {
+        awardBackLink.href = '#' + awardOrigin.route;
+        awardBackLink.dataset.route = awardOrigin.route;
+      }
+
+      for (const view of views) view.hidden = view !== currentView;
+      const navRoute = isProjects ? 'projects' : isExperience ? 'experience' : 'profile';
+      for (const link of document.querySelectorAll('.nav a')) {
+        if (link.dataset.route === navRoute) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      }
+
+      if (isExperience) {
+        for (const detail of roleDetails) detail.hidden = Boolean(roleLink) && detail.id !== route;
+        const returnRoute = roleLink?.id || 'experience-title';
+        for (const link of experienceBackLinks) {
+          link.href = '#' + returnRoute;
+          link.dataset.route = returnRoute;
+        }
+      }
+
+      if (isProjectView) {
+        if (moveFocus) {
+          window.scrollTo(0, 0);
+          currentView.querySelector('.case-hero h1')?.focus({ preventScroll: true });
+        } else {
+          window.scrollTo(0, 0);
+        }
+        return;
+      }
+
+      const position = isExperience ? navigation.experiencePosition
+        : !isProjects && !isExperience ? navigation.profilePosition : undefined;
+      const returnLink = position && document.getElementById(position.linkId);
+      if (returnLink) {
+        if (position.width === window.innerWidth) window.scrollTo(0, position.y);
+        else returnLink.scrollIntoView({ block: 'center' });
+        if (moveFocus) returnLink.focus({ preventScroll: true });
+        return;
+      }
+
+      if (route === 'awards-title' || route === 'experience-title' ||
+                 (route.startsWith('summary-') && roleLinks.has(route.slice('summary-'.length)))) {
+        const target = document.getElementById(route);
+        target.scrollIntoView({ block: route.startsWith('summary-') ? 'center' : 'start' });
+        if (moveFocus) target.focus({ preventScroll: true });
+      } else if (moveFocus) {
+        window.scrollTo(0, 0);
+        currentView.querySelector('h1')?.focus({ preventScroll: true });
+      }
+    }
+
+    function storedRoute() {
+      return location.hash.slice(1) || document.body.dataset.initialRoute || 'profile';
+    }
+
+    function gasRoute(location) {
+      return location.hash || location.parameter.case || location.parameter.page || 'profile';
+    }
+
+    if (gasHistory) {
+      gasHistory.setChangeHandler(({ location: next, state }) => {
+        renderRoute(state?.route || gasRoute(next), true, state || {});
+      });
+    } else {
+      history.scrollRestoration = 'manual';
+      window.addEventListener('hashchange', () => renderRoute(storedRoute(), true, history.state || {}));
+    }
+
+    document.addEventListener('click', (event) => {
+      const link = event.target.closest('a[data-route]');
+      if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+      event.preventDefault();
+      const route = link.dataset.route;
+      const navigation = {};
+      if (link.classList.contains('role-link')) {
+        navigation.roleOrigin = { linkId: link.id, y: window.scrollY, width: window.innerWidth };
+        if (!gasHistory) history.replaceState({ ...history.state, profilePosition: navigation.roleOrigin }, '');
+      }
+      if (link.classList.contains('experience-back') && roleReturnPosition) {
+        navigation.profilePosition = roleReturnPosition;
+      }
+      if (link.id === 'award-citation-link') {
+        const position = { linkId: link.id, y: window.scrollY, width: window.innerWidth };
+        navigation.awardOrigin = { route: activeRoute, position, roleOrigin: roleReturnPosition };
+        if (!gasHistory) history.replaceState({ ...history.state, experiencePosition: position }, '');
+      }
+      if (link === awardBackLink && awardOrigin) {
+        navigation.experiencePosition = awardOrigin.position;
+        navigation.roleOrigin = awardOrigin.roleOrigin;
+      }
+      if (gasHistory) {
+        const params = route === 'profile' ? {} : { page: 'projects' };
+        const fragment = route === 'profile' || route === 'projects' ? '' : route;
+        gasHistory.push({ route, ...navigation }, params, fragment);
+      } else if (storedRoute() !== route) {
+        history.pushState(navigation, '', link.hash);
+      }
+      renderRoute(route, true, navigation);
+    });
+
+    const skipContent = document.getElementById('skip-content');
+    skipContent.addEventListener('click', (event) => {
+      event.preventDefault();
+      document.querySelector('[data-view]:not([hidden]) h1').focus();
+    });
+
+    /* ---------- email copy popover ---------- */
+    const emailTriggers = document.querySelectorAll('.email-trigger');
+    for (const trigger of emailTriggers) {
+      const tip = trigger.closest('.email-wrap').querySelector('.email-tip');
+      const copyBtn = tip.querySelector('.copy-btn');
+      const addr = tip.querySelector('.addr');
+      let resetTimer;
+
+      function setExpanded(open) {
+        tip.hidden = !open;
+        trigger.setAttribute('aria-expanded', String(open));
+      }
+
+      trigger.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const opening = tip.hidden;
+        for (const other of document.querySelectorAll('.email-tip')) {
+          if (other !== tip && !other.hidden) {
+            other.hidden = true;
+            other.closest('.email-wrap').querySelector('.email-trigger').setAttribute('aria-expanded', 'false');
+          }
+        }
+        setExpanded(opening);
+      });
+
+      copyBtn.addEventListener('click', async (event) => {
+        event.stopPropagation();
+        let copied = false;
+        try {
+          await navigator.clipboard.writeText(addr.textContent);
+          copied = true;
+        } catch {
+          try {
+            const field = document.createElement('textarea');
+            field.value = addr.textContent;
+            field.setAttribute('readonly', 'readonly');
+            field.style.position = 'fixed';
+            field.style.left = '-9999px';
+            document.body.appendChild(field);
+            field.select();
+            copied = document.execCommand('copy');
+            field.remove();
+          } catch {}
+        }
+        copyBtn.classList.toggle('copied', copied);
+        copyBtn.textContent = copied ? 'Copied ✓' : 'Select the address';
+        if (!copied) {
+          const range = document.createRange();
+          range.selectNodeContents(addr);
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+        }
+        clearTimeout(resetTimer);
+        resetTimer = setTimeout(() => {
+          copyBtn.classList.remove('copied');
+          copyBtn.textContent = 'Copy';
+        }, 1800);
+      });
+    }
+    function closeAllEmailTips() {
+      for (const tip of document.querySelectorAll('.email-tip')) {
+        if (!tip.hidden) {
+          tip.hidden = true;
+          tip.closest('.email-wrap').querySelector('.email-trigger').setAttribute('aria-expanded', 'false');
+        }
+      }
+    }
+    document.addEventListener('click', (event) => {
+      if (event.target.closest('.email-wrap')) return;
+      closeAllEmailTips();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeAllEmailTips();
+    });
+
+    /* ---------- award zoom ---------- */
+    const awardDialog = document.querySelector('.award-dialog');
+    if (typeof awardDialog.showModal === 'function') {
+      for (const button of document.querySelectorAll('.award-image')) {
+        button.disabled = false;
+        button.addEventListener('click', () => {
+          const figure = button.closest('figure');
+          const photo = button.querySelector('img');
+          const preview = awardDialog.querySelector('img');
+          document.getElementById('award-dialog-title').textContent = figure.querySelector('figcaption').textContent;
+          preview.src = photo.currentSrc || photo.src;
+          preview.alt = photo.alt;
+          awardDialog.showModal();
+        });
+      }
+    }
+
+    renderRoute(storedRoute(), false, gasHistory ? {} : history.state || {});
+    if (gasHistory) window.google.script.url?.getLocation((location) => renderRoute(gasRoute(location)));
+  })();
+</script>
