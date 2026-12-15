@@ -32,6 +32,17 @@ def b64(path):
     with open(path, "rb") as f:
         return base64.b64encode(f.read()).decode("ascii")
 
+def b64_text(path):
+    """Base64 of a TEXT asset with normalized LF endings.
+
+    core.autocrlf=true on Windows checks svg/css out with CRLF, CI Linux
+    checkouts keep the committed LF — without normalizing here the built
+    artifact differs between machines and CI's drift check can never
+    reproduce it. Only for text files: never apply this to png/webp.
+    """
+    with open(path, "rb") as f:
+        return base64.b64encode(f.read().replace(b"\r\n", b"\n")).decode("ascii")
+
 IMG = lambda n: data_uri(asset(n, fallback_webp))
 
 repl = {
@@ -69,7 +80,7 @@ assert "{{IMG_" not in src and "{{THUMB_" not in src
 
 icons = (
     '<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,'
-    + b64(asset("logo-mark-warm.svg", r"c:\Workspace\personal\picture")) + '">\n'
+    + b64_text(asset("logo-mark-warm.svg", r"c:\Workspace\personal\picture")) + '">\n'
     '<link rel="alternate icon" type="image/png" sizes="32x32" href="data:image/png;base64,'
     + b64(asset("favicon-32.png", fallback_warm)) + '">\n'
     '<link rel="apple-touch-icon" href="data:image/png;base64,'
@@ -81,7 +92,8 @@ icons = (
 fonts_path = asset("fonts-inline.css", r"c:\Workspace\personal\picture")
 fonts_inline = ""
 if os.path.exists(fonts_path):
-    fonts_inline = '<style>\n' + open(fonts_path, encoding="utf-8").read() + '\n</style>\n'
+    fonts_inline = '<style>\n' + open(fonts_path, encoding="utf-8", newline="").read() \
+        .replace("\r\n", "\n") + '\n</style>\n'
 
 # swap the Google Fonts links for the embedded @font-face block
 font_links = (
