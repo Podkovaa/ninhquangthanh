@@ -59,6 +59,7 @@ python infrastructure\verify-gas.py
 ```
 
 **Deployment rules:**
+- **CI is check-only** — every push gets built from committed assets: page-integrity asserts pass and `gas/index.html` must match a fresh build (drift → red CI with instructions). Deploying never happens from CI.
 - The public URL is permanent — releases create a new version on the **same** Apps Script deployment (`clasp deploy -i $id`); never create a new deployment.
 - `gas/appsscript.json` manifest is the durable source of truth for web-app access: `ANYONE_ANONYMOUS` (public). A redeploy rebuilds deployment config from this manifest.
 - Changes are verified locally before go-live; the online build is replaced only on an explicit go-live decision.
