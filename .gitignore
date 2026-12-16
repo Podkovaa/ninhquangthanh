@@ -37,3 +37,6 @@ portfolio/*/src.content-ui-*.html
 portfolio/*/src.ui-ok*.html
 portfolio/warm-editorial/src.content-*.html
 portfolio/pdf/src.content-*.html
+
+# python bytecode
+__pycache__/
