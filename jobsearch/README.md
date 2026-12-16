@@ -41,6 +41,23 @@ Pipeline 3 tầng (local-first, không API key):
    360Learning PM 57 — model tự loại đúng pure-engineering/sales roles
    ("product engineer ≠ PM") và chỉ ra gap location/timezone EU.
 
+## Part-time: Jobicy MCP (chọn sau khi so 3 nguồn, 2026-12-16)
+
+Kết luận so sánh Jobicy / Himalayas / RemoteOK: chỉ **Jobicy** thỏa cả 3 —
+part-time có thật + filter được, **MCP server chính thức không auth**
+(`https://jobicy.com/mcp`, Streamable HTTP, stateless POST), REST có full
+description. Himalayas có MCP chính thức nhưng part-time hiếm (1/20);
+RemoteOK không part-time thật và không MCP — bỏ.
+
+`parttime.py`: MCP `search_jobs` (`jobType=part-time`, cursor) → chuẩn hóa
+common shape → **tái dùng `match()` + LLM stage của pipeline MeetFrank** →
+`parttime-scored.md/.json` (kèm cột keyword). Chạy đầu tiên: 26 job part-time
+trong feed 7 ngày của MCP, 19 qua prefilter, best verdict: Monzo Senior Data
+Scientist 30/partial; 0 strong (thực trạng feed, không phải lỗi chấm).
+
+Lưu ý: MCP search chỉ phủ feed 7 ngày (API docs Jobicy); job part-time cũ hơn
+chỉ tra được theo id. Himalayas giữ làm nguồn phụ khi cần pool lớn.
+
 Yêu cầu LLM bước 3: daemon Ollama chạy ở `localhost:11434` (máy anh có sẵn,
 models cloud routed qua ollama.com).
 
