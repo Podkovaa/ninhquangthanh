@@ -1,13 +1,15 @@
 {
   "name": "Ninh Quang Thanh",
   "headline": "Business Analyst & Product Manager — Fintech",
-  "location": "Hanoi, Vietnam",
+  "location": "Hanoi, Vietnam (UTC+7)",
+  "workSetup": "remote OK (portfolio and tooling all remote-delivered)",
+  "languages": ["Vietnamese (native)", "English (working)"],
   "source": "portfolio/warm-editorial/src.html (Warm Editorial, approved 2026-12)",
   "roleTargets": {
     "strong": ["business analyst", "product analyst", "product manager", "product owner", "bpm analyst", "product specialist"],
-    "alsoOk": ["project analyst", "business process analyst", "fintech analyst", "platform analyst", "delivery analyst"]
+    "alsoOk": ["project analyst", "business process analyst", "fintech analyst", "platform analyst", "delivery analyst", "product designer (research-heavy)"]
   },
-  "seniority": ["junior mid", "mid", "mid senior", "senior", "lead", "principal"],
+  "seniority": ["mid", "mid senior", "senior", "lead"],
   "skills": {
     "strong": [
       "requirements", "functional specification", "brd", "uat", "acceptance",
@@ -18,10 +20,31 @@
     "nice": [
       "lark", "larksuite", "pos", "web3", "nft", "trading", "fintech", "securities",
       "python", "matomo", "api", "prototyping", "ai", "wireframe", "jira", "confluence",
-      "kyc", "payments", "banking"
+      "kyc", "payments", "banking", "tokenomics", "chainlink", "smart contract",
+      "analytics", "tradingview"
     ]
   },
   "industries": ["fintech", "securities", "bank", "trading", "crypto", "blockchain", "saas", "payments"],
-  "languages": "vietnamese + english",
-  "excluded": ["legal counsel", "lawyer", "advocate", "recruiter", "talent acquisition", "sales", "marketing", "graphic designer", "videographer", "mechanic"]
+  "excluded": ["legal counsel", "lawyer", "advocate", "recruiter", "talent acquisition", "sales representative", "marketing", "graphic designer", "videographer", "mechanic"],
+  "certifications": [
+    "IBM PM — Certified IT Project Manager",
+    "Techcombank CEO Tech-Transformation Award 2023 (Top 6 honorees)",
+    "No. 1 — IB Hackathon 2023, AI for Fintech"
+  ],
+  "highlights": [
+    "9+ years of business analysis practice (since 2017); grew from BA into owning products end to end at a top Vietnamese securities firm",
+    "Owns product lifecycle end to end: demand intake, analysis, work breakdown, launch with sales, revenue accountability, post-launch Matomo-driven optimization",
+    "Facilitates Scrum ceremonies (sprint planning, backlog prioritization with stakeholders, per-cycle demos)",
+    "Uses SQL on the data warehouse to answer business questions and support UAT"
+  ],
+  "evidence": {
+    "tcbs-securities-fintech": "Expert Business Analyst, Digital at Techcom Securities (TCBS) — requirements + delivery for customer-facing features on TCInvest (securities investment platform); contributed to TradingView chart order entry and the Stock Insight feature; owned the Kaizen initiative for the all-in-one investment app, launched to customers; highlighted at the 2023 CEO Tech-Transformation Award ceremony (Top 6).",
+    "fund-product-ownership": "Fund Product Foundation — full product ownership from demand intake to launch, sales rollout with revenue accountability, Matomo tracking on key journeys, and optimization each cycle.",
+    "ibm-bpm-operations": "Runs operations products on core IBM BPM at TCBS: plans delivery by year/quarter/month/sprint, documents functional specifications and business rules, full-scope CCBA-style BA work (elicitation, process mapping, acceptance support).",
+    "nftify-blockchain": "NFTify (Ekoios, 2020-2021, launched July 2021) — BA and PM on one mandate: clarified idea into a three-platform product scope (storefront builder, customer storefronts, internal admin) across Ethereum, BNB Chain, Polygon; specified tokenomics (N1 token), burn-and-mint cross-chain bridge, gasless payments, lazy minting; platform reached $18M transaction volume, 13K+ storefronts, 500K+ NFTs listed; became one of Ekoios' top-performing product lines.",
+    "larklink-chainlink": "Larklink — verified how client apps consume live Chainlink Data Feeds (ETH/USD on Ethereum mainnet over RPC): versioned policy checks (source, address, units/decimals, freshness) with four defined outcomes, SHA-256 evidence chain, on-chain report manifest, escrow release via EIP-712 signatures in MetaMask.",
+    "minipos-sas": "MiniPOS — point-of-sale for a small retail client on zero infrastructure: Google Apps Script web app (9 views, 22 server functions) with Google Sheets as the database, cash/transfer/MoMo payments, reports; deployed live v1.0 to daily selling.",
+    "future-engine-trading": "FUTURE ENGINE — automated Binance USDⓈ-M perpetual futures trading system: twelve-layer pipeline, 118 unit tests, 24/7 paper loop with Telegram reporting, testnet live orders; found and quantified a 7× backtest inflation from a short-side exit bug, re-classed the strategy as unproven on evidence; engine/backtest replay parity 100%.",
+    "vti-early-career": "Business Analyst at VTI — early-career software delivery analysis."
+  }
 }

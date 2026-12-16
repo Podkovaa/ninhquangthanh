@@ -1,0 +1,227 @@
+[
+ {
+  "id": "J02",
+  "title": "Senior Product Manager - Rewards & Network Effects",
+  "company": "Finom",
+  "url": "https://meetfrank.com/jobs/finom/senior-product-manager-rewards-network-effects",
+  "score": 63,
+  "verdict": "partial",
+  "reason": "Fintech PM at right seniority mirrors TCBS end-to-end product ownership; rewards/growth A/B testing scope absent and EU-remote base mismatches Vietnam."
+ },
+ {
+  "id": "J01",
+  "title": "AI & ML Product Manager",
+  "company": "TheFork",
+  "url": "https://meetfrank.com/jobs/thefork/ai-ml-product-manager",
+  "score": 58,
+  "verdict": "partial",
+  "reason": "PM role with SQL + analytics optimization matches his product-ownership profile; restaurant-booking domain diverges from fintech and Paris base weakens timezone fit."
+ },
+ {
+  "id": "J05",
+  "title": "Product Manager",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/product-manager-10",
+  "score": 57,
+  "verdict": "partial",
+  "reason": "PM duties (backlog, specifications, Scrum) match TCBS delivery record; edtech domain differs from fintech and remote work restricted to France."
+ },
+ {
+  "id": "J03",
+  "title": "Group Product Manager",
+  "company": "Lodgify",
+  "url": "https://meetfrank.com/jobs/lodgify/group-product-manager-3",
+  "score": 42,
+  "verdict": "partial",
+  "reason": "PM role is a core target and his end-to-end ownership qualifies; Lodgify GPM lead scope and missing description prevent domain and seniority verification."
+ },
+ {
+  "id": "J06",
+  "title": "Analytics Engineer",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/analytics-engineer",
+  "score": 30,
+  "verdict": "partial",
+  "reason": "SQL-on-warehouse practice overlaps, but analytics engineer is not a BA/PM role; French fluency and Snowflake/BI modeling depth absent."
+ },
+ {
+  "id": "J04",
+  "title": "Sr. Smart Contract Engineer",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/sr-smart-contract-engineer",
+  "score": 26,
+  "verdict": "skip",
+  "reason": "Blockchain/Web3 domain overlaps via NFTify and Chainlink work, but senior smart-contract engineering is a developer role, not his BA/PM practice."
+ },
+ {
+  "id": "J23",
+  "title": "Sr. Data Engineer",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/sr-data-engineer",
+  "score": 15,
+  "verdict": "skip",
+  "reason": "Blockchain domain genuinely matches (NFTify, Chainlink, Binance), but Sr. Data Engineer requires pipeline engineering candidate lacks; SQL-on-warehouse only."
+ },
+ {
+  "id": "J24",
+  "title": "Sr. Data Engineer",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/sr-data-engineer",
+  "score": 15,
+  "verdict": "skip",
+  "reason": "Duplicate: strong crypto domain fit (NFTify, Chainlink, FUTURE ENGINE) but pure large-scale data engineering role; candidate is BA/PM, not DE."
+ },
+ {
+  "id": "J08",
+  "title": "Senior Support Engineer - Americas",
+  "company": "Validation Cloud",
+  "url": "https://meetfrank.com/jobs/validation-cloud/senior-support-engineer-americas",
+  "score": 14,
+  "verdict": "skip",
+  "reason": "Web3 infrastructure domain gives mild overlap, but Americas-hours support engineering contradicts BA/PM targets, Vietnam timezone, and no support experience."
+ },
+ {
+  "id": "J07",
+  "title": "Kotlin Multiplatform Product Engineer",
+  "company": "Superb",
+  "url": "https://meetfrank.com/jobs/superb/kotlin-multiplatform-product-engineer",
+  "score": 12,
+  "verdict": "skip",
+  "reason": "Kotlin Multiplatform mobile engineering unrelated to BA/PM profile; no iOS/Android development evidence anywhere."
+ },
+ {
+  "id": "J12",
+  "title": "Engineering Lead",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/engineering-lead",
+  "score": 8,
+  "verdict": "skip",
+  "reason": "Fit: deep blockchain/DeFi domain overlap (NFTify, Chainlink, tokenomics). Gap: hands-on Solidity/TypeScript engineering lead with people management; candidate is BA/PM, not an engineer."
+ },
+ {
+  "id": "J18",
+  "title": "Solution Expert",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/solution-expert-4",
+  "score": 8,
+  "verdict": "skip",
+  "reason": "Solutions consulting loosely touches BA skills, but role needs French fluency, Paris/France residency, and SaaS onboarding focus; no language or location evidence."
+ },
+ {
+  "id": "J13",
+  "title": "Senior UX Product Designer",
+  "company": "Immunefi",
+  "url": "https://meetfrank.com/jobs/immunefi/senior-ux-product-designer",
+  "score": 7,
+  "verdict": "skip",
+  "reason": "Fit: Web3 domain; candidate targets research-heavy product designer adjacently. Gap: demands 6+ years visual UX/UI craft and design systems; no design evidence at all."
+ },
+ {
+  "id": "J16",
+  "title": "Smart Contract Engineer",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/smart-contract-engineer-2",
+  "score": 7,
+  "verdict": "skip",
+  "reason": "Fit: strong blockchain domain (bridges, Chainlink feed verification, tokenomics). Gap: hands-on Solidity smart contract engineering; candidate has no coding evidence, is BA/PM."
+ },
+ {
+  "id": "J10",
+  "title": "Regional Account Manager Auto UK",
+  "company": "Zopa",
+  "url": "https://meetfrank.com/jobs/zopa/regional-account-manager-auto-uk",
+  "score": 5,
+  "verdict": "skip",
+  "reason": "Fit: Zopa is consumer fintech/lending. Gap: UK-based B2B auto-dealer account management needing sales record, driving license, London travel; candidate is Vietnam BA/PM."
+ },
+ {
+  "id": "J17",
+  "title": "Senior SRE (Site Reliability Engineer) M/F",
+  "company": "Agicap",
+  "url": "https://meetfrank.com/jobs/agicap/senior-sre-site-reliability-engineer-mf",
+  "score": 5,
+  "verdict": "skip",
+  "reason": "Fintech SaaS domain overlaps slightly, but Senior SRE is pure infrastructure/DevOps with zero candidate evidence; BA/PM cannot cover SRE authority duties."
+ },
+ {
+  "id": "J09",
+  "title": "Video Presenters",
+  "company": "Koinly",
+  "url": "https://meetfrank.com/jobs/koinly/video-presenters",
+  "score": 3,
+  "verdict": "skip",
+  "reason": "Fit: crypto/fintech domain (Koinly). Gap: on-camera video presenting needing native C2 fluency and pro studio setup; no evidence; not a BA/PM role."
+ },
+ {
+  "id": "J19",
+  "title": "Client Success Partner - Enterprise",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/client-success-partner-enterprise-4",
+  "score": 3,
+  "verdict": "skip",
+  "reason": "Customer success role, native French required, edtech not fintech; no CS or HR background in candidate evidence."
+ },
+ {
+  "id": "J11",
+  "title": "Senior Compliance Manager",
+  "company": "Unit4",
+  "url": "https://meetfrank.com/jobs/unit4/senior-compliance-manager",
+  "score": 2,
+  "verdict": "skip",
+  "reason": "Fit: remote senior leadership level. Gap: ESG/global compliance program ownership, a legal/compliance discipline with zero candidate evidence; wrong role type."
+ },
+ {
+  "id": "J14",
+  "title": "Technical Lead",
+  "company": "eAgronom",
+  "url": "https://meetfrank.com/jobs/eagronom/technical-lead",
+  "score": 2,
+  "verdict": "skip",
+  "reason": "Fit: lead-level seniority band. Gap: backend architecture, Rails/Elixir, engineering team leadership; agtech domain, no overlap with BA/PM fintech profile."
+ },
+ {
+  "id": "J15",
+  "title": "Manager IT & Security (all genders) - Munich, Part Time",
+  "company": "capmo",
+  "url": "https://meetfrank.com/jobs/capmo/manager-it-security-all-genders-munich-part-time",
+  "score": 2,
+  "verdict": "skip",
+  "reason": "Fit: senior manager scope, some process skills. Gap: IT/network security management, cybersecurity protocols, Munich-based; wrong discipline, location, and no evidence."
+ },
+ {
+  "id": "J20",
+  "title": "APPLY FOR FUTURE JOBS IN SALES! 🚀",
+  "company": "Lodgify",
+  "url": "https://meetfrank.com/jobs/lodgify/apply-for-future-jobs-in-sales",
+  "score": 2,
+  "verdict": "skip",
+  "reason": "Pure sales pipeline (SDR/sales specialist), vacation-rental domain; candidate targets BA/PM roles with no sales experience."
+ },
+ {
+  "id": "J21",
+  "title": "Business Development Representative UK",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/business-development-representative-uk-2",
+  "score": 2,
+  "verdict": "skip",
+  "reason": "Junior BDR sales role, UK-based, needs SDR experience Candidate lacks; edtech domain irrelevant to fintech BA/PM targets."
+ },
+ {
+  "id": "J22",
+  "title": "Business Development Representative",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/business-development-representative-8",
+  "score": 2,
+  "verdict": "skip",
+  "reason": "BDR cold-outbound sales in France; no sales development, Salesforce, or French evidence; completely different function from BA/PM."
+ },
+ {
+  "id": "J25",
+  "title": "Business Development Representative DACH (m/f/d)",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/business-development-representative-dach-mfd",
+  "score": 2,
+  "verdict": "skip",
+  "reason": "Sales-revenue launch experience is the only faint tie, but BDR is pure prospecting sales, requires native German, DACH-based, junior level — no match for BA/PM profile in Vietnam."
+ }
+]

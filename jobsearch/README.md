@@ -20,16 +20,29 @@ với thông tin CV trong project. Công cụ local-only, chạy bằng Python t
 ## Cách chạy
 
 ```bash
-python jobsearch/meetfrank_client.py            # fetch 115 remote jobs -> jobs.json
-python jobsearch/match_jobs.py                  # match vs cv-profile.json -> jobs-matched.md
+python jobsearch/meetfrank_client.py            # fetch remote jobs -> jobs.json
+python jobsearch/match_jobs.py                  # keyword prefilter -> jobs-matched.md
+python jobsearch/llm_score.py --top 25          # LLM re-score top 25 -> llm-scored.md
 ```
 
-- `cv-profile.json` — hồ sơ năng lực trích từ
-  [portfolio/warm-editorial/src.html](../portfolio/warm-editorial/src.html):
-  role targets, skills (strong/nice), industries, excluded roles.
-- Scoring minh bạch (keyword word-boundary, no LLM): role +34, skill +9/+5,
-  industry +6, seniority +4, salary shown +6, company reviews +6, disqualified
-  keywords loại hẳn. Scale 0–100.
+Pipeline 3 tầng (local-first, không API key):
+
+1. **Fetch** — `meetfrank_client.py`: GraphQL cursor-walk (lọc FULLY remote).
+2. **Prefilter** — `match_jobs.py`: keyword word-boundary minh bạch, loại hẳn
+   role bị loại trừ, rank toàn bộ pool. CV ở `cv-profile.json` — có khối
+   `evidence/` trích từng case study (TCBS/TCInvest, fund product, IBM BPM,
+   NFTify $18M/13K storefronts, Larklink Chainlink, MiniPOS 9 views/22
+   functions, FUTURE ENGINE 118 tests + parity 100%) — dữ liệu gốc để LLM
+   chấm có căn cứ, không đoán mò.
+3. **LLM re-score** — `llm_score.py`: top 25 qua Ollama local
+   (`glm-5.3-flash:cloud` mặc định, `--model` để đổi), prompt kèm profile +
+   evidence + snippets từng job; yêu cầu JSON verdict `strong|partial|skip`
+   + reason. Chạy đầu tiên (top 25): Finom Sr PM 63, TheFork AI/ML PM 58,
+   360Learning PM 57 — model tự loại đúng pure-engineering/sales roles
+   ("product engineer ≠ PM") và chỉ ra gap location/timezone EU.
+
+Yêu cầu LLM bước 3: daemon Ollama chạy ở `localhost:11434` (máy anh có sẵn,
+models cloud routed qua ollama.com).
 
 ## Hạn chế đã biết
 
