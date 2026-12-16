@@ -11,6 +11,11 @@
 !/infrastructure/
 !/portfolio/
 !/docs/UI-UX-ASSESSMENT.md
+!/jobsearch/
+# jobsearch/ is tooling + a snapshot of results; regenerate with
+#   python jobsearch/meetfrank_client.py && python jobsearch/match_jobs.py
+# jobs.json is a large generated dump — keep it out of the whitelist:
+jobsearch/jobs.json
 
 # inside portfolio — only the live "Warm Editorial" edition (+ v2 source of truth)
 !/portfolio/warm-editorial/

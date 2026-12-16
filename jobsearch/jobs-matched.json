@@ -1,0 +1,975 @@
+[
+ {
+  "score": 45.0,
+  "title": "AI & ML Product Manager",
+  "company": "TheFork",
+  "url": "https://meetfrank.com/jobs/thefork/ai-ml-product-manager",
+  "salaryRange": null,
+  "reasons": [
+   "role: product manager (+34)",
+   "skills: requirements, sql, backlog",
+   "nice-to-have: ai",
+   "company reviews (4 total, avg 4.8)"
+  ],
+  "publishedAt": "2025-05-14T10:38:40.000Z"
+ },
+ {
+  "score": 36.2,
+  "title": "Senior Product Manager - Rewards & Network Effects",
+  "company": "Finom",
+  "url": "https://meetfrank.com/jobs/finom/senior-product-manager-rewards-network-effects",
+  "salaryRange": null,
+  "reasons": [
+   "role: product manager (+34)",
+   "skills: roadmap",
+   "nice-to-have: banking",
+   "seniority: senior",
+   "company reviews (2 total, avg 3)"
+  ],
+  "publishedAt": "2025-08-14T15:19:36.162Z"
+ },
+ {
+  "score": 28.8,
+  "title": "Group Product Manager",
+  "company": "Lodgify",
+  "url": "https://meetfrank.com/jobs/lodgify/group-product-manager-3",
+  "salaryRange": null,
+  "reasons": [
+   "role: product manager (+34)",
+   "industry: saas",
+   "company reviews (3 total, avg 4.7)"
+  ],
+  "publishedAt": "2026-10-13T15:33:02.465Z"
+ },
+ {
+  "score": 25.0,
+  "title": "Product Manager",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/product-manager-10",
+  "salaryRange": {
+   "from": 240,
+   "to": 400,
+   "period": "MONTH",
+   "currency": {
+    "code": "USD",
+    "symbol": "$"
+   }
+  },
+  "reasons": [
+   "role: product manager (+34)",
+   "salary shown"
+  ],
+  "publishedAt": "2026-10-22T16:25:57.280Z"
+ },
+ {
+  "score": 23.1,
+  "title": "Sr. Smart Contract Engineer",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/sr-smart-contract-engineer",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "nice-to-have: web3, payments",
+   "industry: crypto, blockchain, payments"
+  ],
+  "publishedAt": "2024-01-25T22:37:48.279Z"
+ },
+ {
+  "score": 21.2,
+  "title": "Kotlin Multiplatform Product Engineer",
+  "company": "Superb",
+  "url": "https://meetfrank.com/jobs/superb/kotlin-multiplatform-product-engineer",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements, agile",
+   "nice-to-have: pos, payments",
+   "industry: payments"
+  ],
+  "publishedAt": "2025-03-08T09:26:54.139Z"
+ },
+ {
+  "score": 18.1,
+  "title": "Analytics Engineer",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/analytics-engineer",
+  "salaryRange": {
+   "from": 240,
+   "to": 400,
+   "period": "MONTH",
+   "currency": {
+    "code": "USD",
+    "symbol": "$"
+   }
+  },
+  "reasons": [
+   "skills: requirements, sql",
+   "nice-to-have: ai",
+   "salary shown"
+  ],
+  "publishedAt": "2026-10-21T09:29:39.239Z"
+ },
+ {
+  "score": 18.1,
+  "title": "Senior Support Engineer - Americas",
+  "company": "Validation Cloud",
+  "url": "https://meetfrank.com/jobs/validation-cloud/senior-support-engineer-americas",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "nice-to-have: web3, ai",
+   "industry: blockchain",
+   "seniority: senior"
+  ],
+  "publishedAt": "2026-06-17T17:50:46.000Z"
+ },
+ {
+  "score": 16.2,
+  "title": "Video Presenters",
+  "company": "Koinly",
+  "url": "https://meetfrank.com/jobs/koinly/video-presenters",
+  "salaryRange": null,
+  "reasons": [
+   "skills: acceptance",
+   "nice-to-have: fintech",
+   "industry: fintech, crypto"
+  ],
+  "publishedAt": "2025-07-10T03:19:39.189Z"
+ },
+ {
+  "score": 15.6,
+  "title": "Senior Compliance Manager",
+  "company": "Unit4",
+  "url": "https://meetfrank.com/jobs/unit4/senior-compliance-manager",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "industry: saas",
+   "seniority: senior",
+   "company reviews (1 total, avg 4)"
+  ],
+  "publishedAt": "2026-09-08T15:14:20.420Z"
+ },
+ {
+  "score": 15.6,
+  "title": "Engineering Lead",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/engineering-lead",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "industry: crypto, blockchain",
+   "seniority: lead"
+  ],
+  "publishedAt": "2024-09-04T12:49:13.183Z"
+ },
+ {
+  "score": 15.0,
+  "title": "Senior UX Product Designer",
+  "company": "Immunefi",
+  "url": "https://meetfrank.com/jobs/immunefi/senior-ux-product-designer",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "nice-to-have: web3",
+   "industry: crypto",
+   "seniority: senior"
+  ],
+  "publishedAt": "2025-03-13T17:01:30.000Z"
+ },
+ {
+  "score": 15.0,
+  "title": "Technical Lead",
+  "company": "eAgronom",
+  "url": "https://meetfrank.com/jobs/eagronom/technical-lead",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "nice-to-have: ai",
+   "seniority: lead",
+   "company reviews (13 total, avg 4.8)"
+  ],
+  "publishedAt": "2025-01-29T13:44:19.000Z"
+ },
+ {
+  "score": 15.0,
+  "title": "Manager IT & Security (all genders) - Munich, Part Time",
+  "company": "capmo",
+  "url": "https://meetfrank.com/jobs/capmo/manager-it-security-all-genders-munich-part-time",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements, stakeholder",
+   "industry: saas"
+  ],
+  "publishedAt": "2021-10-05T11:13:10.000Z"
+ },
+ {
+  "score": 13.8,
+  "title": "Senior SRE (Site Reliability Engineer) M/F",
+  "company": "Agicap",
+  "url": "https://meetfrank.com/jobs/agicap/senior-sre-site-reliability-engineer-mf",
+  "salaryRange": {
+   "from": 53,
+   "to": 70,
+   "period": "HOUR",
+   "currency": {
+    "code": "EUR",
+    "symbol": "€"
+   }
+  },
+  "reasons": [
+   "industry: saas",
+   "seniority: senior",
+   "salary shown",
+   "company reviews (3 total, avg 3.7)"
+  ],
+  "publishedAt": "2023-03-01T16:04:46.491Z"
+ },
+ {
+  "score": 13.1,
+  "title": "Solution Expert",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/solution-expert-9",
+  "salaryRange": {
+   "from": 240,
+   "to": 400,
+   "period": "MONTH",
+   "currency": {
+    "code": "USD",
+    "symbol": "$"
+   }
+  },
+  "reasons": [
+   "skills: requirements",
+   "industry: saas",
+   "salary shown"
+  ],
+  "publishedAt": "2026-06-26T09:07:02.523Z"
+ },
+ {
+  "score": 13.1,
+  "title": "Client Success Partner - Enterprise",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/client-success-partner-enterprise-4",
+  "salaryRange": {
+   "from": 240,
+   "to": 400,
+   "period": "MONTH",
+   "currency": {
+    "code": "USD",
+    "symbol": "$"
+   }
+  },
+  "reasons": [
+   "skills: requirements",
+   "industry: saas",
+   "salary shown"
+  ],
+  "publishedAt": "2025-10-09T11:14:38.705Z"
+ },
+ {
+  "score": 13.1,
+  "title": "Business Development Representative",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/business-development-representative-8",
+  "salaryRange": {
+   "from": 240,
+   "to": 400,
+   "period": "MONTH",
+   "currency": {
+    "code": "USD",
+    "symbol": "$"
+   }
+  },
+  "reasons": [
+   "skills: requirements",
+   "industry: saas",
+   "salary shown"
+  ],
+  "publishedAt": "2024-08-01T11:28:23.713Z"
+ },
+ {
+  "score": 13.1,
+  "title": "Sr. Data Engineer",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/sr-data-engineer-2",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "industry: crypto, blockchain"
+  ],
+  "publishedAt": "2024-07-17T13:08:31.973Z"
+ },
+ {
+  "score": 13.1,
+  "title": "Sr. Data Engineer",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/sr-data-engineer",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "industry: crypto, blockchain"
+  ],
+  "publishedAt": "2024-07-16T12:34:01.712Z"
+ },
+ {
+  "score": 13.1,
+  "title": "Junior SRE (Site Reliability Engineer) M/F",
+  "company": "Agicap",
+  "url": "https://meetfrank.com/jobs/agicap/junior-sre-site-reliability-engineer-mf",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "industry: saas",
+   "company reviews (3 total, avg 3.7)"
+  ],
+  "publishedAt": "2023-11-10T17:20:52.834Z"
+ },
+ {
+  "score": 12.5,
+  "title": "Partner Technology Strategist – AI & Azure",
+  "company": "Companial",
+  "url": "https://meetfrank.com/jobs/companial/partner-technology-strategist-ai-azure",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "nice-to-have: ai",
+   "company reviews (1 total, avg 5)"
+  ],
+  "publishedAt": "2026-10-23T17:33:40.122Z"
+ },
+ {
+  "score": 12.5,
+  "title": "(Senior) Data Engineer (m/f/x)",
+  "company": "HelloBetter",
+  "url": "https://meetfrank.com/jobs/hellobetter/senior-data-engineer-mfx-3",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: python, ai",
+   "seniority: senior",
+   "company reviews (1 total, avg 4)"
+  ],
+  "publishedAt": "2025-04-07T11:04:02.000Z"
+ },
+ {
+  "score": 12.5,
+  "title": "Java Backend Developer - Power the Engine of Next-Gen Payments",
+  "company": "ViaBill",
+  "url": "https://meetfrank.com/jobs/viabill/java-backend-developer-power-the-engine-of-next-gen-payments",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "nice-to-have: payments",
+   "industry: payments"
+  ],
+  "publishedAt": "2022-03-01T11:44:29.567Z"
+ },
+ {
+  "score": 11.9,
+  "title": "Senior Gameplay Designer (Enemies)",
+  "company": "CD PROJEKT RED",
+  "url": "https://meetfrank.com/jobs/cd-projekt-red/senior-gameplay-designer-enemies",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "seniority: senior",
+   "company reviews (1 total, avg 5)"
+  ],
+  "publishedAt": "2026-11-03T12:11:05.936Z"
+ },
+ {
+  "score": 11.9,
+  "title": "Senior DevSecOps Engineer",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/senior-devsecops-engineer",
+  "salaryRange": {
+   "from": 240,
+   "to": 400,
+   "period": "MONTH",
+   "currency": {
+    "code": "USD",
+    "symbol": "$"
+   }
+  },
+  "reasons": [
+   "skills: requirements",
+   "seniority: senior",
+   "salary shown"
+  ],
+  "publishedAt": "2026-10-06T08:48:52.275Z"
+ },
+ {
+  "score": 11.2,
+  "title": "Senior Project Manager (Intralogistics and Robotics)",
+  "company": "Nomagic",
+  "url": "https://meetfrank.com/jobs/nomagic/senior-project-manager-intralogistics-and-robotics-5",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "nice-to-have: ai",
+   "seniority: senior"
+  ],
+  "publishedAt": "2026-11-02T08:20:58.024Z"
+ },
+ {
+  "score": 10.6,
+  "title": "Product Designer",
+  "company": "SwissBorg",
+  "url": "https://meetfrank.com/jobs/swissborg/product-designer-2",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: ai",
+   "industry: blockchain",
+   "company reviews (2 total, avg 4)"
+  ],
+  "publishedAt": "2025-01-21T09:24:15.191Z"
+ },
+ {
+  "score": 10.6,
+  "title": "Smart Contract Engineer",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/smart-contract-engineer-2",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: payments",
+   "industry: blockchain, payments"
+  ],
+  "publishedAt": "2024-01-25T20:20:41.097Z"
+ },
+ {
+  "score": 10.0,
+  "title": "Full Stack developer, TypeScript, React, node.js mid or senior",
+  "company": "eeedo oy",
+  "url": "https://meetfrank.com/jobs/eeedo-oy/full-stack-developer-typescript-react-nodejs-mid-or-senior",
+  "salaryRange": {
+   "from": 2500,
+   "to": 5500,
+   "period": "MONTH",
+   "currency": {
+    "code": "EUR",
+    "symbol": "€"
+   }
+  },
+  "reasons": [
+   "industry: saas",
+   "seniority: mid",
+   "salary shown"
+  ],
+  "publishedAt": "2026-12-06T09:25:00.907Z"
+ },
+ {
+  "score": 10.0,
+  "title": "Senior Software Engineer - Frontend",
+  "company": "Restream.io",
+  "url": "https://meetfrank.com/jobs/restreamio/senior-software-engineer-frontend-4",
+  "salaryRange": {
+   "from": 4000,
+   "to": 6500,
+   "period": "MONTH",
+   "currency": {
+    "code": "EUR",
+    "symbol": "€"
+   }
+  },
+  "reasons": [
+   "seniority: senior",
+   "salary shown",
+   "company reviews (3 total, avg 5)"
+  ],
+  "publishedAt": "2026-11-24T06:25:03.938Z"
+ },
+ {
+  "score": 10.0,
+  "title": "Senior Design Engineer",
+  "company": "Restream.io",
+  "url": "https://meetfrank.com/jobs/restreamio/senior-design-engineer",
+  "salaryRange": {
+   "from": 3000,
+   "to": 6000,
+   "period": "MONTH",
+   "currency": {
+    "code": "EUR",
+    "symbol": "€"
+   }
+  },
+  "reasons": [
+   "seniority: senior",
+   "salary shown",
+   "company reviews (3 total, avg 5)"
+  ],
+  "publishedAt": "2026-11-02T17:25:00.657Z"
+ },
+ {
+  "score": 9.4,
+  "title": "Italian Language Teacher (Online, Freelance)",
+  "company": "Mondosol",
+  "url": "https://meetfrank.com/jobs/mondosol/italian-language-teacher-online-freelance",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "company reviews (2 total, avg 1)"
+  ],
+  "publishedAt": "2026-07-10T21:01:23.375Z"
+ },
+ {
+  "score": 9.4,
+  "title": "Solution Expert",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/solution-expert-4",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "industry: saas"
+  ],
+  "publishedAt": "2025-07-23T14:07:21.467Z"
+ },
+ {
+  "score": 9.4,
+  "title": "Trust & Safety specialist Finnish",
+  "company": "Yubo",
+  "url": "https://meetfrank.com/jobs/yubo/trust-safety-specialist-finnish-2",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "company reviews (1 total, avg 5)"
+  ],
+  "publishedAt": "2025-05-13T07:55:15.939Z"
+ },
+ {
+  "score": 9.4,
+  "title": "NLP/ML Engineer (M/F)",
+  "company": "SESAMm",
+  "url": "https://meetfrank.com/jobs/sesamm/nlpml-engineer-mf",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: python, ai, banking"
+  ],
+  "publishedAt": "2025-04-30T14:04:26.000Z"
+ },
+ {
+  "score": 9.4,
+  "title": "Smart Contract Engineer",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/smart-contract-engineer",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "industry: blockchain"
+  ],
+  "publishedAt": "2024-01-25T22:51:49.812Z"
+ },
+ {
+  "score": 9.4,
+  "title": "Sr. Backend Engineer",
+  "company": "Risk Labs",
+  "url": "https://meetfrank.com/jobs/risk-labs/sr-backend-engineer",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements",
+   "industry: blockchain"
+  ],
+  "publishedAt": "2023-07-24T22:19:17.130Z"
+ },
+ {
+  "score": 7.5,
+  "title": "Director of Growth (Acquisition and Experimentation)",
+  "company": "Lodgify",
+  "url": "https://meetfrank.com/jobs/lodgify/director-of-growth-acquisition-and-experimentation",
+  "salaryRange": null,
+  "reasons": [
+   "industry: saas",
+   "company reviews (3 total, avg 4.7)"
+  ],
+  "publishedAt": "2026-11-30T16:03:04.266Z"
+ },
+ {
+  "score": 7.5,
+  "title": "Solution Expert",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/solution-expert-6",
+  "salaryRange": {
+   "from": 240,
+   "to": 400,
+   "period": "MONTH",
+   "currency": {
+    "code": "USD",
+    "symbol": "$"
+   }
+  },
+  "reasons": [
+   "industry: saas",
+   "salary shown"
+  ],
+  "publishedAt": "2025-12-23T17:49:53.448Z"
+ },
+ {
+  "score": 7.5,
+  "title": "Product Onboarding Specialist - APAC",
+  "company": "Lodgify",
+  "url": "https://meetfrank.com/jobs/lodgify/product-onboarding-specialist-apac",
+  "salaryRange": null,
+  "reasons": [
+   "industry: saas",
+   "company reviews (3 total, avg 4.7)"
+  ],
+  "publishedAt": "2025-06-30T15:33:33.978Z"
+ },
+ {
+  "score": 6.9,
+  "title": "Technical Consultant",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/technical-consultant-7",
+  "salaryRange": {
+   "from": 240,
+   "to": 400,
+   "period": "MONTH",
+   "currency": {
+    "code": "USD",
+    "symbol": "$"
+   }
+  },
+  "reasons": [
+   "nice-to-have: python",
+   "salary shown"
+  ],
+  "publishedAt": "2026-05-11T08:04:10.538Z"
+ },
+ {
+  "score": 6.9,
+  "title": "Global Head of Support",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/global-head-of-support-2",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: ai",
+   "industry: saas"
+  ],
+  "publishedAt": "2025-07-03T06:44:23.428Z"
+ },
+ {
+  "score": 6.2,
+  "title": "Senior Manager, Revenue Accounting & Order-to-Cash",
+  "company": "Pigment",
+  "url": "https://meetfrank.com/jobs/pigment/senior-manager-revenue-accounting-order-to-cash",
+  "salaryRange": null,
+  "reasons": [
+   "seniority: senior",
+   "company reviews (2 total, avg 5)"
+  ],
+  "publishedAt": "2026-09-24T00:48:29.897Z"
+ },
+ {
+  "score": 6.2,
+  "title": "Engineering Team Lead - DAM",
+  "company": "Frontify",
+  "url": "https://meetfrank.com/jobs/frontify/engineering-team-lead-dam-3",
+  "salaryRange": null,
+  "reasons": [
+   "industry: saas",
+   "seniority: lead"
+  ],
+  "publishedAt": "2025-02-28T16:23:37.001Z"
+ },
+ {
+  "score": 5.6,
+  "title": "Frontend Staff Engineer",
+  "company": "Koinly",
+  "url": "https://meetfrank.com/jobs/koinly/frontend-staff-engineer",
+  "salaryRange": null,
+  "reasons": [
+   "skills: acceptance"
+  ],
+  "publishedAt": "2026-08-01T17:14:47.329Z"
+ },
+ {
+  "score": 5.6,
+  "title": "Principal Scientist Computational Chemistry",
+  "company": "Apheris",
+  "url": "https://meetfrank.com/jobs/apheris/principal-scientist-computational-chemistry",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: ai",
+   "seniority: principal"
+  ],
+  "publishedAt": "2025-05-20T10:50:55.000Z"
+ },
+ {
+  "score": 5.6,
+  "title": "Werkstudent:in im Client Support",
+  "company": "Breuninger",
+  "url": "https://meetfrank.com/jobs/breuninger/werkstudentin-im-client-support",
+  "salaryRange": null,
+  "reasons": [
+   "skills: agile"
+  ],
+  "publishedAt": "2024-03-05T08:16:51.317Z"
+ },
+ {
+  "score": 5.6,
+  "title": "Software Engineer Mobile Android/iOS",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/software-engineer-mobile-androidios",
+  "salaryRange": null,
+  "reasons": [
+   "skills: requirements"
+  ],
+  "publishedAt": "2021-10-01T09:46:05.765Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Head of Cyber GRC",
+  "company": "Boku",
+  "url": "https://meetfrank.com/jobs/boku/head-of-cyber-grc",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (28 total, avg 4)"
+  ],
+  "publishedAt": "2026-12-04T08:51:46.000Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Regional Account Manager Auto (North West)",
+  "company": "Zopa",
+  "url": "https://meetfrank.com/jobs/zopa/regional-account-manager-auto-north-west",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (1 total, avg 5)"
+  ],
+  "publishedAt": "2026-11-20T10:25:14.424Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Enterprise Account Executive - Nordics",
+  "company": "Pigment",
+  "url": "https://meetfrank.com/jobs/pigment/enterprise-account-executive-nordics",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (2 total, avg 5)"
+  ],
+  "publishedAt": "2026-10-06T13:06:43.900Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Enterprise Account Executive - Iberia",
+  "company": "Pigment",
+  "url": "https://meetfrank.com/jobs/pigment/enterprise-account-executive-iberia",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (2 total, avg 5)"
+  ],
+  "publishedAt": "2026-09-23T18:17:38.330Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Enterprise Account Executive - Benelux",
+  "company": "Pigment",
+  "url": "https://meetfrank.com/jobs/pigment/enterprise-account-executive-benelux",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (2 total, avg 5)"
+  ],
+  "publishedAt": "2026-09-23T18:05:28.956Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Technical Solutions Consultant (x/f/m)",
+  "company": "Pigment",
+  "url": "https://meetfrank.com/jobs/pigment/technical-solutions-consultant-xfm",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (2 total, avg 5)"
+  ],
+  "publishedAt": "2026-09-07T11:42:15.311Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Partner Readiness Manager",
+  "company": "Pigment",
+  "url": "https://meetfrank.com/jobs/pigment/partner-readiness-manager",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (2 total, avg 5)"
+  ],
+  "publishedAt": "2026-08-11T18:35:10.170Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Partner Success Manager Italy",
+  "company": "Companial",
+  "url": "https://meetfrank.com/jobs/companial/partner-success-manager-italy",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (1 total, avg 5)"
+  ],
+  "publishedAt": "2026-07-14T08:51:23.553Z"
+ },
+ {
+  "score": 3.8,
+  "title": "English Language Teacher (Online, Freelance)",
+  "company": "Mondosol",
+  "url": "https://meetfrank.com/jobs/mondosol/english-language-teacher-online-freelance",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (2 total, avg 1)"
+  ],
+  "publishedAt": "2026-07-11T07:30:58.251Z"
+ },
+ {
+  "score": 3.8,
+  "title": "EPM Consultant - DACH",
+  "company": "Pigment",
+  "url": "https://meetfrank.com/jobs/pigment/epm-consultant-dach",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (2 total, avg 5)"
+  ],
+  "publishedAt": "2025-08-04T15:50:59.836Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Technical Support Engineer",
+  "company": "Sweis, Inc",
+  "url": "https://meetfrank.com/jobs/sweis-inc/technical-support-engineer",
+  "salaryRange": {
+   "from": 35000,
+   "to": 120000,
+   "period": "YEAR",
+   "currency": {
+    "code": "USD",
+    "symbol": "$"
+   }
+  },
+  "reasons": [
+   "salary shown"
+  ],
+  "publishedAt": "2025-07-18T10:22:32.740Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Executive Assistant",
+  "company": "Sweis, Inc",
+  "url": "https://meetfrank.com/jobs/sweis-inc/executive-assistant",
+  "salaryRange": {
+   "from": 35,
+   "to": 80,
+   "period": "HOUR",
+   "currency": {
+    "code": "USD",
+    "symbol": "$"
+   }
+  },
+  "reasons": [
+   "salary shown"
+  ],
+  "publishedAt": "2025-07-18T10:15:33.228Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Customer Support Agent (NL, DE, FI or FR)",
+  "company": "Donkey Republic",
+  "url": "https://meetfrank.com/jobs/donkey-republic/customer-support-agent-nl-de-fi-or-fr",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (1 total, avg 5)"
+  ],
+  "publishedAt": "2025-06-25T21:02:15.283Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Support Team Executive - Sunrise Team",
+  "company": "Moneybox",
+  "url": "https://meetfrank.com/jobs/moneybox/support-team-executive-sunrise-team",
+  "salaryRange": null,
+  "reasons": [
+   "company reviews (3 total, avg 4.3)"
+  ],
+  "publishedAt": "2023-10-10T15:30:01.713Z"
+ },
+ {
+  "score": 3.8,
+  "title": "Medior Backend Engineer",
+  "company": "Sensorfact",
+  "url": "https://meetfrank.com/jobs/sensorfact/medior-backend-engineer",
+  "salaryRange": null,
+  "reasons": [
+   "industry: saas"
+  ],
+  "publishedAt": "2022-08-10T15:48:39.000Z"
+ },
+ {
+  "score": 3.1,
+  "title": "Product Designer",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/product-designer-7",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: ai"
+  ],
+  "publishedAt": "2026-11-05T15:25:46.742Z"
+ },
+ {
+  "score": 3.1,
+  "title": "Head of GTM Systems & AI",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/head-of-gtm-systems-ai",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: ai"
+  ],
+  "publishedAt": "2026-09-16T14:12:50.864Z"
+ },
+ {
+  "score": 3.1,
+  "title": "Head of GTM Systems & AI (m/f/d)",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/head-of-gtm-systems-ai-mfd",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: ai"
+  ],
+  "publishedAt": "2026-09-16T14:11:42.439Z"
+ },
+ {
+  "score": 3.1,
+  "title": "Head of GTM Systems & AI",
+  "company": "360Learning",
+  "url": "https://meetfrank.com/jobs/360learning/head-of-gtm-systems-ai-3",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: ai"
+  ],
+  "publishedAt": "2026-09-16T13:52:57.773Z"
+ },
+ {
+  "score": 3.1,
+  "title": "Associate Customer Success Manager - Talent Pool (m/f/d)",
+  "company": "ecoplanet",
+  "url": "https://meetfrank.com/jobs/ecoplanet/associate-customer-success-manager-talent-pool-mfd",
+  "salaryRange": null,
+  "reasons": [
+   "nice-to-have: ai"
+  ],
+  "publishedAt": "2025-01-24T13:19:49.000Z"
+ },
+ {
+  "score": 2.5,
+  "title": "Senior Support Specialist",
+  "company": "Airtame",
+  "url": "https://meetfrank.com/jobs/airtame/senior-support-specialist",
+  "salaryRange": null,
+  "reasons": [
+   "seniority: senior"
+  ],
+  "publishedAt": "2026-11-18T16:20:43.000Z"
+ },
+ {
+  "score": 2.5,
+  "title": "Senior PHP Developer (m/f/d)",
+  "company": "P&M",
+  "url": "https://meetfrank.com/jobs/pm/senior-php-developer-mwd",
+  "salaryRange": null,
+  "reasons": [
+   "seniority: senior"
+  ],
+  "publishedAt": "2022-07-23T02:57:37.414Z"
+ }
+]

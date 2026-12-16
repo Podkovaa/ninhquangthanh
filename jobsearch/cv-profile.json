@@ -1,0 +1,27 @@
+{
+  "name": "Ninh Quang Thanh",
+  "headline": "Business Analyst & Product Manager — Fintech",
+  "location": "Hanoi, Vietnam",
+  "source": "portfolio/warm-editorial/src.html (Warm Editorial, approved 2026-12)",
+  "roleTargets": {
+    "strong": ["business analyst", "product analyst", "product manager", "product owner", "bpm analyst", "product specialist"],
+    "alsoOk": ["project analyst", "business process analyst", "fintech analyst", "platform analyst", "delivery analyst"]
+  },
+  "seniority": ["junior mid", "mid", "mid senior", "senior", "lead", "principal"],
+  "skills": {
+    "strong": [
+      "requirements", "functional specification", "brd", "uat", "acceptance",
+      "sql", "data analysis", "ibm bpm", "bpm", "process automation", "workflow",
+      "stakeholder", "backlog", "scrum", "agile", "sprint planning",
+      "product lifecycle", "go live", "roadmap", "user flows"
+    ],
+    "nice": [
+      "lark", "larksuite", "pos", "web3", "nft", "trading", "fintech", "securities",
+      "python", "matomo", "api", "prototyping", "ai", "wireframe", "jira", "confluence",
+      "kyc", "payments", "banking"
+    ]
+  },
+  "industries": ["fintech", "securities", "bank", "trading", "crypto", "blockchain", "saas", "payments"],
+  "languages": "vietnamese + english",
+  "excluded": ["legal counsel", "lawyer", "advocate", "recruiter", "talent acquisition", "sales", "marketing", "graphic designer", "videographer", "mechanic"]
+}
