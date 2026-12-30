@@ -1,23 +1,25 @@
-"""Refresh C:/Workspace/personal/gas/index.html from the approved Warm Editorial build.
+"""Refresh C:/Workspace/personal/gas/index.html from the approved PROD build.
 
-Source of truth: portfolio/warm-editorial/Index.html (built by
-`python build.py` in portfolio/warm-editorial — images/files inlined from
-%TEMP%/v2assets; run `python picture/make-icons.py` once first on a fresh
-%TEMP%). This script verifies the copy is complete & deploy-ready.
+Source of truth (2026-12-30, user-approved for golive): the dual-theme warm
+edition WITH the pm-delivery view and the ADLC illustration —
+proposal-full-ui-2026-12-30.html at repo root. The proposal build is
+self-contained (all images inlined as data URIs); this script verifies the
+copy is complete & deploy-ready before clasp push.
 """
 import os, re, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.normpath(os.path.join(HERE, os.pardir, "portfolio", "warm-editorial", "Index.html"))
+SRC = os.path.normpath(os.path.join(HERE, os.pardir, "proposal-full-ui-2026-12-30.html"))
 DST = os.path.join(HERE, "index.html")
 
 if not os.path.exists(SRC):
-    raise SystemExit("missing warm build: run portfolio/warm-editorial/build.py first")
+    raise SystemExit("missing approved PROD build: proposal-full-ui-2026-12-30.html at repo root")
 
 src = open(SRC, encoding="utf-8").read()
 assert 'data-initial-route="profile"' in src, "router bootstrapping missing"
 assert "{{" not in src, "unresolved placeholders"
 assert src.count("<img") >= 30, "images not inlined?"
+assert 'id="pm-delivery"' in src, "pm-delivery view missing"
 
 src = re.sub(r"data-initial-route=\"\w+\"", 'data-initial-route="profile"', src)
 open(DST, "w", encoding="utf-8", newline="\n").write(src)

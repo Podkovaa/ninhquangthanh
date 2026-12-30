@@ -15,9 +15,9 @@
     "note": "URL cố định vĩnh viễn; golive chỉ tăng version ẩn danh bên trong cùng deployment id này."
   },
   "currentVersion": {
-    "number": 10,
-    "date": "2026-12-15",
-    "description": "logo .sigil (v3) + tab favicon NQT Drive thumbnail &sz=w64.png — GAS setFaviconUrl yêu cầu URL kết thúc đuôi ảnh (v10); @8 layout gap fix"
+    "number": 12,
+    "date": "2026-12-30",
+    "description": "Dual-theme warm edition with PM delivery view (deep-link ?page=pm-delivery), From-SDLC-to-ADLC illustration, PM delivery router + nav entry; unified palette with proposal-full-ui-2026-12-30. Old @10 build kept as gas/index-backup-v10-2026-12-15.html (also in remote project). Source of truth switched to proposal-full-ui-2026-12-30.html per user."
   },
   "tabs": {
     "faviconUrl": "https://drive.google.com/thumbnail?id=1R0awJETfgd7b1phCBOWOuSjwvQICZR1r&sz=w64.png",
@@ -27,9 +27,13 @@
     "/exec": "profile",
     "/exec?page=experience": "experience",
     "/exec?page=projects": "projects",
+    "/exec?page=pm-delivery": "pm-delivery",
     "/exec?case=<ibm-bpm|fund-product|larklink|minipos|nftify|future-engine>": "case study"
   },
   "pending": [],
+  "knownIssues": [
+    "2026-12-30: user browser hitting 'Sorry, unable to open the file at this time' on a /macros/u/1/s/<id>/exec URL — that form is a per-session Google account-slot path and has NO public routing (anonymous curl = 404). The canonical /macros/s/<id>/exec serves fine (HTTP 200, full page, anonymous). Always share the canonical URL; for the user's own multi-account browser use incognito or switch the active Google profile."
+  ],
   "login": {
     "method": "npx @google/clasp login (browser của user)",
     "credentialsLocation": "~/.clasprc.json (ngoài repo — không copy, không đọc in token)",

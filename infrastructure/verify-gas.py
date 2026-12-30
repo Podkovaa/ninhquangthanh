@@ -28,6 +28,7 @@ ROUTES = {
     "": "profile",
     "?page=experience": "experience",
     "?page=projects": "projects",
+    "?page=pm-delivery": "pm-delivery",
     "?case=ibm-bpm": "ibm-bpm",
     "?case=fund-product": "fund-product",
     "?case=larklink": "larklink",

@@ -6,6 +6,7 @@
  *   /exec                      → profile
  *   /exec?page=projects        → projects
  *   /exec?page=experience      → experience
+ *   /exec?page=pm-delivery     → pm delivery
  *   /exec?case=ibm-bpm         → a case study
  *     (ibm-bpm | fund-product | larklink | minipos | nftify | future-engine)
  *
@@ -21,7 +22,7 @@
 var FAVICON_URL = "https://drive.google.com/thumbnail?id=1R0awJETfgd7b1phCBOWOuSjwvQICZR1r&sz=w64.png";
 
 var ROUTES = [
-  'profile', 'experience', 'projects',
+  'profile', 'experience', 'projects', 'pm-delivery',
   'ibm-bpm', 'fund-product', 'larklink', 'minipos', 'nftify', 'future-engine'
 ];
 

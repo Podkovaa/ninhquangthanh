@@ -25,6 +25,7 @@ repl = {
     "{{IMG_MINIPOS}}": data_uri(os.path.join(assets, "case-minipos.webp")),
     "{{IMG_FUTURE_1}}": data_uri(os.path.join(assets, "case-future-1.webp")),
     "{{IMG_FUTURE_2}}": data_uri(os.path.join(assets, "case-future-2.webp")),
+    "{{IMG_ADLC}}": data_uri(os.path.join(assets, "adlc-diagram.webp")),
     "{{LOGO_TCBS}}": data_uri(os.path.join(assets, "logo-tcbs.webp")),
     "{{LOGO_EKOIOS}}": data_uri(os.path.join(assets, "logo-ekoios.webp")),
     "{{LOGO_VTI}}": data_uri(os.path.join(assets, "logo-vti.webp")),
@@ -55,8 +56,8 @@ standalone = (
     "<!doctype html>\n<html lang=\"en\">\n<head>\n"
     "<meta charset=\"utf-8\">\n"
     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n"
-    "<meta name=\"theme-color\" media=\"(prefers-color-scheme: light)\" content=\"#f3f6fa\">\n"
-    "<meta name=\"theme-color\" media=\"(prefers-color-scheme: dark)\" content=\"#0a1523\">\n"
+    "<meta name=\"theme-color\" media=\"(prefers-color-scheme: light)\" content=\"#f8f7f4\">\n"
+    "<meta name=\"theme-color\" media=\"(prefers-color-scheme: dark)\" content=\"#1b1815\">\n"
     "<meta name=\"description\" content=\"Ninh Quang Thanh's business analysis portfolio, with work in securities, process automation, and blockchain products.\">\n"
     + icons +
     "<title>Ninh Quang Thành — Business Analyst Portfolio</title>\n"

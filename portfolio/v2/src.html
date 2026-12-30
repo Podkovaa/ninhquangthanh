@@ -5,64 +5,69 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
 <style>
   /* ============================================================
-     Design tokens — "fintech ledger": cool navy paper, Inter + JetBrains
+     Design tokens — "warm editorial": warm paper, Inter + JetBrains
      Mono (Systems Universe type pairing),
-     Techcombank blue as the working accent, brand red reserved
-     for award marks. Layout: one 74rem content column, three
-     routed views (profile · experience · projects).
+     bronze #876647 as the working accent, brand red reserved
+     for award marks. Palette unified with proposal-full-ui-2026-12-30.
+     Layout: one 74rem content column, routed views
+     (profile · experience · projects · pm-delivery).
      ============================================================ */
   :root {
     color-scheme: light dark;
 
     --gutter-l: max(18px, env(safe-area-inset-left, 0px));
     --gutter-r: max(18px, env(safe-area-inset-right, 0px));
-    --bg: light-dark(#f3f6fa, #0a1523);
-    --surface: light-dark(#ffffff, #101f33);
-    --ink: light-dark(#0c2038, #e8eef7);
-    --text: light-dark(#2d3f54, #b6c4d4);
-    --muted: light-dark(#52687e, #8197ae);
-    --accent: light-dark(#005eb2, #6cb4ff);
-    --on-accent: light-dark(#ffffff, #06111f);
-    --accent-soft: light-dark(#e3eefb, #16304e);
-    --line: light-dark(#d4dde8, #24384f);
-    --soft: light-dark(#ebf1f8, #16273f);
-    --hero: light-dark(#e7eef7, #0d1b2d);
-    --dot: light-dark(#cbd9e8, #213a55);
+    --bg: light-dark(#f8f7f4, #1b1815);
+    --surface: light-dark(#ffffff, #242019);
+    --ink: light-dark(#222222, #f0ebe3);
+    --text: light-dark(#4b4944, #c9c2b6);
+    --muted: light-dark(#66645f, #a29a8c);
+    --accent: light-dark(#876647, #c8a06a);
+    --on-accent: light-dark(#ffffff, #1b1815);
+    --accent-soft: light-dark(#f0e9e1, #2d2820);
+    --line: light-dark(#dcd7cf, #3a352c);
+    --soft: light-dark(#efebe5, #201c17);
+    --hero: light-dark(#efebe5, #201c17);
+    --dot: light-dark(#dcd7cf, #31302b);
     --tcb: light-dark(#c8102e, #ff8296);
-    --sigil-a: light-dark(#2b99e0, #9ed2ff);
+    --sigil-a: light-dark(#a98a63, #d9b98e);
     /* console-dark family — reserved (banner & pv-live tile removed in Ledger Editorial;
        keep tokens; any future console-dark fill must derive gradients via color-mix, no hex):
        fill is dark in BOTH themes by design, so all four tokens below hold
        one constant value per side of light-dark(). Token grammar:
        --color-background-emphasized (the fill) + --color-on-<fill> for text.
        Gradient stops derive from the base token via color-mix — no hex here. */
-    --color-background-emphasized: light-dark(#081527, #081527);
-    --color-on-emphasized: light-dark(#e6effb, #e6effb);
-    --color-on-emphasized-muted: light-dark(#96c0ea, #96c0ea);
+    --color-background-emphasized: light-dark(#231f19, #231f19);
+    --color-on-emphasized: light-dark(#f0ebe3, #f0ebe3);
+    --color-on-emphasized-muted: light-dark(#b3a893, #b3a893);
     --color-on-emphasized-success: light-dark(#34d399, #34d399);
     /* logo plate behind company logos — white card in both themes */
     --color-background-card: light-dark(#ffffff, #ffffff);
-    --chip-blue-bg: light-dark(#e3eefb, #142c47);
-    --chip-blue-fg: light-dark(#005eb2, #9ecdf6);
+    --chip-blue-bg: light-dark(#f0e9e1, #2d2820);
+    --chip-blue-fg: light-dark(#876647, #c8a06a);
     --chip-teal-bg: light-dark(#dcf1ee, #0f2f2c);
     --chip-teal-fg: light-dark(#0b6d64, #7fd4c9);
     --chip-green-bg: light-dark(#e0f2e5, #12291c);
     --chip-green-fg: light-dark(#177b45, #93d9ac);
     --chip-purple-bg: light-dark(#eae4f8, #251f42);
     --chip-purple-fg: light-dark(#5c4a9c, #c3b8f5);
-    --chip-slate-bg: light-dark(#e6ebf2, #1a283b);
-    --chip-slate-fg: light-dark(#46586e, #a9bcda);
+    --chip-slate-bg: light-dark(#e6e3dd, #2a2620);
+    --chip-slate-fg: light-dark(#5c574f, #b8b2a4);
     --chip-amber-bg: light-dark(#fbeed7, #332610);
     --chip-amber-fg: light-dark(#8a5a11, #f0ca85);
     --note-bg: light-dark(#fdf4e3, #2e230d);
     --note-fg: light-dark(#6b4a10, #ecc98c);
     --note-brd: light-dark(#d5a13f, #96741f);
-    --va-blue: light-dark(#0f63b5, #1c4e7e);
+    --va-blue: light-dark(#876647, #5a4128);
     --va-teal: light-dark(#0d7168, #14595a);
     --va-purple: light-dark(#5b4a9c, #2f2a55);
-    --va-slate: light-dark(#35507a, #1e3252);
-    --shadow-1: light-dark(0 2px 6px rgb(12 32 56 / .05), 0 14px 34px rgb(12 32 56 / .09), 0 2px 6px rgb(0 0 0 / .25), 0 14px 34px rgb(0 0 0 / .38));
-    --shadow-2: light-dark(0 4px 10px rgb(12 32 56 / .1), 0 22px 55px rgb(12 32 56 / .18), 0 4px 12px rgb(0 0 0 / .4), 0 26px 60px rgb(0 0 0 / .55));
+    --va-slate: light-dark(#5c574f, #2a2620);
+    --shadow-1: light-dark(
+     0 1px 2px rgb(34 34 34 / .04), 0 8px 24px rgb(34 34 34 / .05),
+     0 1px 2px rgb(0 0 0 / .3), 0 8px 24px rgb(0 0 0 / .35));
+    --shadow-2: light-dark(
+     0 2px 4px rgb(34 34 34 / .05), 0 16px 40px rgb(34 34 34 / .08),
+     0 2px 4px rgb(0 0 0 / .3), 0 16px 40px rgb(0 0 0 / .4));
     --sans: "Inter", -apple-system, "Segoe UI", system-ui, sans-serif;
     --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
     --font-display: "Newsreader", Georgia, "Times New Roman", serif;
@@ -695,12 +700,32 @@
   .fd-step .n {
     flex-shrink: 0;
     display: grid; place-items: center;
-    width: 1.2rem; height: 1.2rem;
+    min-width: 1.2rem;
+    padding-inline: .15rem;
     border-radius: .28rem;
     background: var(--accent-soft); color: var(--accent);
     font: 700 .6rem/1 var(--mono);
   }
   .fd-arrow { color: var(--muted); font: 600 .85rem/1 var(--mono); padding-inline: .12rem; }
+  /* pm delivery view — shared bits */
+  .pm-see { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .55rem; align-items: center; }
+  .pm-cards { display: grid; gap: .85rem; margin-top: .7rem; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 760px) { .pm-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .pm-point {
+    min-width: 0;
+    padding: .95rem 1.05rem 1.1rem;
+    border: 1px solid var(--line); border-radius: .55rem;
+    background: var(--surface);
+  }
+  .pm-point h4 {
+    margin-bottom: .45rem;
+    font: 600 .72rem/1.5 var(--mono);
+    letter-spacing: .1em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .pm-point p { margin: 0; font-size: .95rem; line-height: 1.6; max-width: none; }
+  /* the pm delivery view reads as one column so flowbands span full width */
+  #pm-delivery .case-body { grid-template-columns: minmax(0, 1fr); }
   /* case screenshot gallery */
   .case-shots {
     grid-column: 1 / -1;
@@ -800,7 +825,9 @@
     .experience-role { grid-template-columns: minmax(0, 1fr); gap: .45rem; }
     .cover-figure { max-width: 34rem; }
     .stamp { left: -.4rem; }
-    .header-inner { gap: .5rem; }
+    .header-inner { gap: .5rem; flex-wrap: wrap; }
+    .header-tools { order: 1; margin-left: auto; }
+    .nav { order: 2; flex-basis: 100%; }
     .nav a { padding: .25rem .6rem; font-size: .9rem; }
     .nav a svg { display: none; }
     .hero-inner { padding-block: 2.1rem 1.7rem; }
@@ -909,6 +936,7 @@
       <a href="#profile" data-route="profile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-profile"/></svg>Profile</a>
       <a href="#experience" data-route="experience"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-experience"/></svg>Experience</a>
       <a href="#projects" data-route="projects"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-projects"/></svg>Projects</a>
+      <a href="#pm-delivery" data-route="pm-delivery"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-delivery"/></svg>PM delivery</a>
     </nav>
     <div class="header-tools">
       <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark theme" title="Switch theme">
@@ -1376,6 +1404,58 @@
     </div>
   </section>
 
+<section id="pm-delivery" data-view aria-labelledby="pm-delivery-title" hidden>
+    <div class="hero case-hero">
+      <div class="container case-hero-inner">
+        <a class="button small case-back-to" href="#profile" data-route="profile"><span class="arrow" aria-hidden="true">←</span> Back to profile</a>
+        <p class="meta case-meta">Role view · Project management · from 2021 to today</p>
+        <h1 id="pm-delivery-title" tabindex="-1">Delivery, before and after AI</h1>
+      </div>
+    </div>
+    <div class="container case-wrap">
+      <div class="case-body">
+        <div class="case-story">
+          <div class="case-flowband" aria-label="Where each project sits on the AI progression">
+            <h4>Where each of my projects sits</h4>
+            <ul class="fd-row">
+              <li class="fd-step"><span class="n">L1</span>IBM BPM at TCBS — no AI</li>
+              <li class="fd-arrow" aria-hidden="true">·</li>
+              <li class="fd-step"><span class="n">L1</span>Ekoios programs — human-only PM</li>
+              <li class="fd-arrow" aria-hidden="true">·</li>
+              <li class="fd-step"><span class="n">L2</span>Digital team, fund line — AI-assisted</li>
+              <li class="fd-arrow" aria-hidden="true">·</li>
+              <li class="fd-step"><span class="n">L3–4</span>Larklink · MiniPOS · this site — 100% AI</li>
+            </ul>
+          </div>
+          <section><h3>Before AI — every step was a person</h3><p>The method I ran on IBM BPM operations products at TCBS and on Ekoios client programs. Six phases iterated in sprints, every step owned by a person on my team — no AI anywhere in the loop.</p><div class="pm-cards">
+            <div class="pm-point"><h4>Plan &amp; cadence</h4><p><b>Plan, design, build, test, deploy, maintain</b> — iterated in sprints. The roadmap is agreed with business owners <b>by year, quarter, month, and sprint</b>: every team knows what is coming and when, and requirements are challenged, not passed through.</p></div>
+            <div class="pm-point"><h4>Spec before build</h4><p>Each release gets a <b>functionally complete specification</b>, and edge cases are walked through with the dev team <b>before</b> build starts — so the build starts with a shared, testable picture instead of assumptions.</p></div>
+            <div class="pm-point"><h4>People &amp; friction</h4><p>Sprint planning and <b>daily Scrum</b> set the rhythm; a working demo closes every cycle. Friction is settled against one source of truth — <b>spec, acceptance criteria, data</b> — while the problem is still small; sensitive calls land in a <b>written record</b>, and the score is <b>velocity and the release date</b>.</p></div>
+            <div class="pm-point"><h4>Deploy &amp; cost</h4><p>Go-live runs through the <b>environment handover</b> with infra; the business rollout is owned as far as <b>revenue</b>. Cost tracks <b>human hours</b>: <b>velocity-based</b> forecasting sized with the client's PMs and dev leads, and every <b>change request</b> gets a new, visible estimate.</p></div>
+          </div></section>
+          <section><h3>After AI — a loop, not a switch</h3><p>The method did not get replaced — its steps merged, and the PM's job moved from attending every step to owning the gates between them.</p><div class="pm-cards">
+            <div class="pm-point"><h4>The loop</h4><p><b>AI drafts → people accept, reject, challenge → AI revises.</b> Each maturity level only moves where that gate sits, and <b>risk decides</b> the level: TCBS keeps full human gates; my solo builds run faster because one person owns every gate.</p></div>
+            <div class="pm-point"><h4>The division of labor</h4><p>Split by <b>risk and verifiability</b>. People keep the intent, the spec's acceptance, the plan's challenge, high-risk approval, and the fix. AI drafts, tests, and deploys <b>low-risk changes only</b>.</p></div>
+            <div class="pm-point"><h4>The management interface</h4><p>Output quality is decided by input quality: the <b>spec and the acceptance criteria</b> become the interface the whole loop is run through — the pre-AI skill does not disappear, it moves up a role.</p></div>
+            <div class="pm-point"><h4>The two-sided budget</h4><p>AI compresses <b>build hours</b> but adds <b>review time and AI spend</b>. The PM balances the two sides — the right number of people, the right amount of AI, at the right risk level — and measures by <b>artifact and outcome</b>, not headcount.</p></div>
+          </div></section>
+          <div class="case-shots">
+            <figure class="case-shot">
+              <img src="{{IMG_ADLC}}" width="1284" height="1605" alt="From SDLC to ADLC diagram: Level 1 Agile SDLC with six phases iterated in sprints (people do all the work, AI has no role) progresses to Level 5 ADLC with three phases on one continuous loop (people set goals and limits and approve all high-risk work; AI spots issues, drafts fixes and deploys low-risk only). The intermediate steps — AI-assisted, AI-built, AI-led — show which phases merge, and the artifact chain shows the AI task and the People gate at each of its six steps." decoding="async">
+              <figcaption><b>From SDLC to ADLC</b> — a progression, not a switch; people stay in the loop at every level. *Deploy merges for pre-agreed low-risk changes only. Adapted from Anthropic's AI-native SDLC playbook.</figcaption>
+            </figure>
+          </div>
+          <div class="draft-note"><strong>The balanced budget</strong>Cost optimization is no longer "fewer people" — it is the right number of people and the right amount of AI, at the right risk level.</div>
+          <div class="pm-see">
+            <a class="arrow-link" id="pm-ibm-bpm" href="#ibm-bpm" data-route="ibm-bpm">IBM BPM case <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="arrow-link" id="pm-fund" href="#fund-product" data-route="fund-product">Fund product case <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="arrow-link" id="pm-larklink" href="#larklink" data-route="larklink">Larklink case <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
 <section class="case-detail" id="ibm-bpm" data-view aria-labelledby="case-ibm-bpm-title" hidden>
     <div class="hero case-hero">
       <div class="container case-hero-inner">
@@ -1760,9 +1840,11 @@
       const isProjects = route === 'projects' || isProjectView;
       const roleLink = roleLinks.get(route);
       const isExperience = route === 'experience' || Boolean(roleLink);
+      const isDelivery = route === 'pm-delivery';
       const currentView = isProjectView ? document.getElementById(route)
         : isProjects ? document.getElementById('projects')
         : isExperience ? document.getElementById('experience')
+        : isDelivery ? document.getElementById('pm-delivery')
         : document.getElementById('profile');
       activeRoute = route;
       roleReturnPosition = roleLink ? navigation.roleOrigin : undefined;
@@ -1774,10 +1856,16 @@
       }
 
       for (const view of views) view.hidden = view !== currentView;
-      const navRoute = isProjects ? 'projects' : isExperience ? 'experience' : 'profile';
+      const navRoute = isProjects ? 'projects' : isExperience ? 'experience' : isDelivery ? 'pm-delivery' : 'profile';
       for (const link of document.querySelectorAll('.nav a')) {
         if (link.dataset.route === navRoute) link.setAttribute('aria-current', 'page');
         else link.removeAttribute('aria-current');
+      }
+
+      if (isDelivery) {
+        window.scrollTo(0, 0);
+        if (moveFocus) currentView.querySelector('.case-hero h1')?.focus({ preventScroll: true });
+        return;
       }
 
       if (isExperience) {
@@ -1971,5 +2059,18 @@
 
     renderRoute(storedRoute(), false, gasHistory ? {} : history.state || {});
     if (gasHistory) window.google.script.url?.getLocation((location) => renderRoute(gasRoute(location)));
+    /* a browser fragment scroll for a first-load deep link fires after the parser
+       finishes and lands about one scroll-padding short of the top; settle it once.
+       Only top-level view routes are reset — mid-page anchors keep their landing. */
+    if (!gasHistory) {
+      const settleDeepLink = () => {
+        const route = location.hash.slice(1);
+        if (route && views.some((v) => v.id === route) && window.scrollY) window.scrollTo(0, 0);
+      };
+      window.addEventListener('load', () => {
+        requestAnimationFrame(settleDeepLink);
+        setTimeout(settleDeepLink, 150);
+      });
+    }
   })();
 </script>

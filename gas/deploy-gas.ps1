@@ -8,12 +8,8 @@ param([switch]$Golive)
 $ErrorActionPreference = "Stop"
 $here = $MyInvocation.MyCommand.Path | Split-Path -Parent
 
-Write-Host "1/4 build warm-editorial…"
-& python "C:\Workspace\personal\portfolio\warm-editorial\build.py"
-if ($LASTEXITCODE -ne 0) { throw "warm build failed" }
-
-Write-Host "2/4 refresh gas\index.html + preflight…"
-& python (Join-Path $here "build.py")   # có sẵn assert: route marker, {{, >=30 img
+Write-Host "1/2 refresh gas\index.html from approved PROD build + preflight…"
+& python (Join-Path $here "build.py")   # assert: route marker, no {{, >=30 img, view pm-delivery
 if ($LASTEXITCODE -ne 0) { throw "gas build failed" }
 
 if (-not $Golive) {
@@ -21,12 +17,12 @@ if (-not $Golive) {
     exit 0
 }
 
-Write-Host "3/4 clasp push (golive)…"
+Write-Host "2/2 clasp push (golive)…"
 Push-Location $here
 & npx @google/clasp push --force
 if ($LASTEXITCODE -ne 0) { Pop-Location; throw "clasp push failed" }
 
-Write-Host "4/4 redeploy SAME deployment (URL không đổi)…"
+Write-Host "redeploy SAME deployment (URL không đổi)…"
 $idFile = Join-Path $here ".clasp-deploy-id.txt"
 if (-not (Test-Path $idFile)) { Pop-Location; throw "missing .clasp-deploy-id.txt — không tự tạo deployment mới (link phải cố định)" }
 $DeploymentId = (Get-Content $idFile -Raw).Trim()
