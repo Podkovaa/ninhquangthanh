@@ -18,6 +18,8 @@
 !/portfolio/
 !/docs/UI-UX-ASSESSMENT.md
 !/jobsearch/
+# the approved PROD build source for gas/build.py since v12
+!/proposal-full-ui-2026-12-30.html
 # jobsearch/ is tooling + a snapshot of results; regenerate with
 #   python jobsearch/meetfrank_client.py && python jobsearch/match_jobs.py
 # jobs.json is a large generated dump — keep it out of the whitelist:
