@@ -15,6 +15,7 @@ A personal portfolio site for **Ninh Quang Thanh** — Business Analyst & Produc
 | `portfolio/v2/` | v2 design line (source of truth for the UI/content rules the live edition complies with) |
 | `gas/` | Google Apps Script deployment package: `Code.gs` server, `appsscript.json` manifest, build + deploy scripts |
 | `infrastructure/` | Deployment state bookkeeping (`gas-deployment.json`), go-live checklist, one-shot smoke test |
+| `.claude/skills/design-critique/` | Agent skill: measure-first UI/UX critique pass run after visual edits and before every go-live |
 | `docs/UI-UX-ASSESSMENT.md` | UI/UX assessment notes |
 
 ## Architecture

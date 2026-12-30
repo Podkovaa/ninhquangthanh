@@ -7,6 +7,12 @@
 !/README.md
 !/.github/
 !/.github/workflows/ci.yml
+!/.claude/
+!/.claude/skills/
+# only the project-authored design-critique skill is public — owner's own
+# skills under .claude/skills/ stay local by default
+/.claude/skills/*
+!/.claude/skills/design-critique/
 !/gas/
 !/infrastructure/
 !/portfolio/
